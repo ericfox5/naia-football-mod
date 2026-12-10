@@ -1,0 +1,14 @@
+# Shorter forms for names longer than their field: TDNA holds 22 bytes, TLNA 17. First pass 2026-12-08: review.
+team,field,value
+Saint Mary-of-the-Woods,TDNA,St. Mary-of-the-Woods
+Oklahoma Panhandle State,TDNA,Okla. Panhandle State
+Saint Mary-of-the-Woods,TLNA,SMWC
+Oklahoma Panhandle State,TLNA,Okla. Panhandle
+Union Commonwealth,TLNA,Union (KY)
+Kentucky Christian,TLNA,Kentucky Chr.
+MidAmerica Nazarene,TLNA,MidAmerica Naz.
+Saint Francis (IN),TLNA,St. Francis (IN)
+Louisiana Christian,TLNA,Louisiana Chr.
+Webber International,TLNA,Webber Intl.
+Calumet St. Joseph,TLNA,Calumet
+Our Lady of the Lake,TLNA,OLLU

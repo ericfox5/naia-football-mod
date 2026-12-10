@@ -1,0 +1,8 @@
+{
+  "about": "The copies of NCAA Football 14 (BLUS31159) on the build PC that tools/engine/stock-set.ts compares. There is no unmodded dump here, so 'stock' is: byte-identical in every copy listed. ref is the copy the packs are measured against. A disc entry is a game folder; a pack entry is the 14Forever download folder (its archives only).",
+  "ref": "${RPCS3_ROOT}/dev_hdd0/disc/BLUS31159-[NCAA Football 14]",
+  "others": [
+    { "name": "FCS mod as TheFloridaManCustoms ships it", "disc": "${DESKTOP}/FCS/FCS/BLUS31159-[NCAA Football 14]" },
+    { "name": "14Forever 0.1 (College Football Revamped V21 based)", "pack": "${DESKTOP}/14Forever 0.1 (2026.10.17)/14Forever 0.1 (2026.10.17)" }
+  ]
+}

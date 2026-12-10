@@ -1,0 +1,31 @@
+# State (as in the team list) -> region of the high-school stadium models: NE, MW, NW, SE or SW.
+state,region
+Maine,NE
+New Hampshire,NE
+Vermont,NE
+Massachusetts,NE
+Rhode Island,NE
+Connecticut,NE
+New York,NE
+New Jersey,NE
+Pennsylvania,NE
+Maryland,NE
+Delaware,NE
+Ohio,MW
+Michigan,MW
+Indiana,MW
+Illinois,MW
+West Virginia,MW
+Missouri,MW
+Wisconsin,NW
+Minnesota,NW
+Iowa,NW
+Oregon,NW
+Washington,NW
+Virginia,SE
+Tennessee,SE
+Georgia,SE
+Kentucky,SE
+Mississippi,SE
+North Carolina,SE
+Texas,SW

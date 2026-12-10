@@ -1,0 +1,30 @@
+Version: 1.2
+
+PPU-62e25ebc1957382b34f2778554943e40d6d84e3c:
+  "Test: shipped fix":
+    Games:
+      "NCAA Football 14":
+        BLUS31159: [ 01.00, 01.02 ]
+    Author: "fixture"
+    Notes: "already installed by another installer"
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x00100000, 0x60000000 ]
+  "Someone else's entry":
+    Games:
+      "NCAA Football 14":
+        BLUS31159: [ 01.02 ]
+    Author: "fixture"
+    Patch Version: 1.0
+    Patch:
+      - [ be32, 0x00200000, 0x60000000 ]
+
+PPU-f4c713c703422fec291923adf79305b5626d171b:
+  "Another game: entry":
+    Games:
+      "Another Game":
+        BLUS31178: [ 01.00 ]
+    Author: "fixture"
+    Patch Version: 1.0
+    Patch:
+      - [ utf8, 0x01ca13ac, "XXXX00000" ]

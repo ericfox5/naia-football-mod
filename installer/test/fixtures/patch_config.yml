@@ -1,0 +1,19 @@
+PPU-62e25ebc1957382b34f2778554943e40d6d84e3c:
+  "Test: shipped fix":
+    NCAA Football 14:
+      BLUS31159:
+        01.00:
+          Enabled: true
+        01.02:
+          Enabled: true
+  "Someone else's entry":
+    NCAA Football 14:
+      BLUS31159:
+        01.02:
+          Enabled: false
+PPU-f4c713c703422fec291923adf79305b5626d171b:
+  "Another game: entry":
+    Another Game:
+      BLUS31178:
+        01.00:
+          Enabled: true

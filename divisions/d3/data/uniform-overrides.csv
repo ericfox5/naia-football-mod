@@ -1,0 +1,33 @@
+team,column,value,reason
+Washington (St. Louis),helmet_logo,text:WASHU,research says WASH U logo (U above WASH); the parser kept only WASH
+Wartburg,helmet_logo,text:W,research says orange W over a 'Knights' script; the parser took the quoted script word
+Mount Union,alt_helmet_logo,${ROSTER}/logos/mount-union.png,Eric 2026-11-30: alternate helmet with the earlier M shield mark (same metallic purple)
+Mount Union,alt_helmet_name,Purple M,alternate helmet part name
+Mount Union,alt_helmet_token,MSHD,alternate helmet name token
+Norwich,home_num_fill,#B99457,Eric 2026-12-02 photos: home numbers gold fill with white outline; number style stays block-outline
+Norwich,home_num_outline,#FFFFFF,Eric 2026-12-02 photos: white outline on the gold home numbers
+Norwich,home_collar,#B99457,Eric 2026-12-02: gold neck collar
+Norwich,away_collar,#B99457,Eric 2026-12-02: gold neck collar on the white jersey too
+Norwich,home_sleeve_collar,#B99457,Eric 2026-12-02: gold sleeve-collar ring
+Norwich,away_sleeve_collar,#B99457,Eric 2026-12-02: gold sleeve-collar ring on the white jersey too
+Norwich,brand,nb,Eric 2026-12-02 photos: gold New Balance mark on the right chest
+Norwich,pants_brand_side,right,Eric 2026-12-02 photos: New Balance mark on the player's right hip
+Norwich,pants_home,#9C0A2E,Eric 2026-12-02: home pants stay maroon
+Norwich,pants_stripe,rear-outlined,Eric 2026-12-02: gold side stripe with the white edge only on the rear side
+Norwich,pants_home_stripe_1,#B99457,Eric 2026-12-02: gold pants stripe
+Norwich,pants_home_stripe_2,#FFFFFF,Eric 2026-12-02: white rear edge
+Norwich,pants_away_stripe_1,#9C0A2E,Eric 2026-12-02: away pants keep a maroon stripe on the tan shell
+Norwich,pants_away_stripe_2,#FFFFFF,Eric 2026-12-02: white rear edge on the away stripe
+Norwich,helmet_stripe,wide,Eric 2026-12-02: thicker white centre stripe
+Norwich,helmet_stripe_1,#FFFFFF,Eric 2026-12-02: white stripe centre
+Norwich,helmet_stripe_2,#9C0A2E,Eric 2026-12-02: maroon outline on the white stripe
+Norwich,helmet_logo,${ROSTER}/logos/norwich-shield.png,Eric 2026-12-02 shield https://dhgf5mcbrms62.cloudfront.net/10483120/header-fcHJMd/VVc5Nh6-200x200.webp
+Norwich,helmet_logo_scale,0.8,Eric 2026-12-02: shield sized under the default 1.45 oval
+Norwich,facemask,#9C0A2E,Eric 2026-12-02: maroon facemask
+Norwich,chinstrap,#FFFFFF,Eric 2026-12-02: white chinstrap
+Norwich,sleeve_stripe,none,"Eric 2026-12-03: no shoulder stripes; he asked for numbers on the shoulder pads"
+Norwich,shoulder_numbers,yes,"Eric 2026-12-03: jersey numbers on the shoulder pads; 2026-12-06: yes = the top face of the pads (they were on the sleeve caps), sleeve = the old place"
+Norwich,pants_away_name,Gold,"Eric 2026-12-03: the gold pants were labelled Orange"
+Norwich,helmet_name,Gold,"Eric 2026-12-03: metallic gold helmet, not Orange"
+Norwich,helmet_stripe_outline,9,"Eric 2026-12-06: thicker maroon outline on the helmet stripe (the style default is 4 px; outline is on the shell-side edge only)"
+Norwich,chest_numbers_y,-0.06,"Eric 2026-12-06: front numbers nearly touched the NORWICH wordmark; lower than the generator default -0.03 (the D1AASE scene had +0.042)"

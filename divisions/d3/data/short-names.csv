@@ -1,0 +1,20 @@
+# Shorter forms for names longer than their field: TDNA holds 22 bytes, TLNA 17. A name that is still too long is cut and reported.
+team,field,value
+Wisconsin-Stevens Point,TDNA,UW-Stevens Point
+Vermont State Castleton,TDNA,Vermont St. Castleton
+Wisconsin-Eau Claire,TLNA,UW-Eau Claire
+Wisconsin-La Crosse,TLNA,UW-La Crosse
+Wisconsin-Platteville,TLNA,UW-Platteville
+Wisconsin-River Falls,TLNA,UW-River Falls
+Wisconsin-Stevens Point,TLNA,UW-Stevens Point
+Wisconsin-Whitewater,TLNA,UW-Whitewater
+East Texas Baptist,TLNA,E. Texas Baptist
+Mary Hardin-Baylor,TLNA,M. Hardin-Baylor
+Franklin & Marshall,TLNA,Franklin&Marshall
+Christopher Newport,TLNA,Chris. Newport
+Vermont State Castleton,TLNA,VTSU Castleton
+Washington (St. Louis),TLNA,Washington (STL)
+North Central (IL),TLNA,North Central IL
+Case Western Reserve,TLNA,Case Western
+Washington & Jefferson,TLNA,Wash. & Jefferson
+Concordia (Moorhead),TLNA,Concordia (MN)

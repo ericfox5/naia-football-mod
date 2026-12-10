@@ -1,0 +1,53 @@
+node_modules/
+
+# build output and scratch
+installer/dist/
+installer/generated/
+.scratch/
+.build/
+*.log
+
+# never commit game data: EA archives, executables, saves, extracted textures
+*.ast
+*.AST
+*.ast.*
+EBOOT.BIN
+*.elf
+*.self
+*.pkg
+*.edat
+USR-DATA
+HED-DATA
+PARAM.PFD
+
+# never commit the private patch source or anyone's RPCS3 files
+rpcs3-patches.yml
+imported_patch.yml
+patch_config.yml
+games.yml
+*.bak-*
+# PS3 keys (signing, save, EDAT): read by installer/build-ps3.mjs and embedded in the PS3 exe only, never committed
+installer/private/
+self-keys.json
+save-keys.json
+edat-keys.json
+PS3_DISC.SFB
+
+# school marks and downloaded art are fetched at build or install time, not committed
+archive/
+
+# small hand-written samples for the tests (no game data, no real paths)
+!installer/test/fixtures/*.yml
+
+# install payloads: gathered from the other tools' outputs (game-derived data, school marks); only the folders are kept
+installer/payload/*/*
+!installer/payload/*/.gitkeep
+# other divisions' payloads and generated files (installer/payload-<key>, installer/generated-<key>)
+installer/payload-*/
+installer/generated-*/
+
+__pycache__/
+divisions/local.json
+
+# credit pictures of other people (Fang's picture for the wizard's credit row): kept locally for release builds, not published
+installer/wizard/art/fang.png

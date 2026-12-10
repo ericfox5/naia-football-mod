@@ -1,0 +1,7 @@
+{
+  "about": "Copy to divisions/local.json (not in git) and set the paths of this PC. Every value may also be an environment variable. Values may use ${DESKTOP}, ${HOME}, ${REPO}.",
+  "vars": {
+    "RPCS3_ROOT": "C:/path/to/your/rpcs3",
+    "NAIA_WORK": "C:/path/to/your/naia-work-folder"
+  }
+}

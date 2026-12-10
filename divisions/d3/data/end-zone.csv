@@ -1,0 +1,24 @@
+# End zone words where the plain upper-case name does not fit (15 characters) or reads badly.
+# kind school: key = team as in the team list. kind nickname: key = the nickname as in the team list.
+kind,key,text
+school,Wisconsin-Eau Claire,UW-EAU CLAIRE
+school,Wisconsin-La Crosse,UW-LA CROSSE
+school,Wisconsin-Oshkosh,UW-OSHKOSH
+school,Wisconsin-Platteville,UW-PLATTEVILLE
+school,Wisconsin-River Falls,UW-RIVER FALLS
+school,Wisconsin-Stevens Point,STEVENS POINT
+school,Wisconsin-Stout,UW-STOUT
+school,Wisconsin-Whitewater,UW-WHITEWATER
+school,East Texas Baptist,ETBU
+school,Mary Hardin-Baylor,UMHB
+school,Franklin & Marshall,F&M
+school,Illinois Wesleyan,IWU
+school,Christopher Newport,CNU
+school,Vermont State Castleton,CASTLETON
+school,William Paterson,WPU
+school,Washington (St. Louis),WASHU
+school,Case Western Reserve,CASE WESTERN
+school,Washington & Jefferson,W&J
+nickname,Fighting Muskies,MUSKIES
+nickname,Battling Bishops,BISHOPS
+nickname,Golden Tornadoes,TORNADOES

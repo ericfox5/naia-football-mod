@@ -1,0 +1,7 @@
+# Field ids that cannot be painted for their team (no field bigfile, or shared with another stadium row) -> a spare field id no stadium row uses.
+flid,spare,note
+BROWNX,INTERN,Bowdoin: no BROWNX_FIELD bigfile in qkl_fe2ig.ast
+AIRFOR,CUSACH,East Texas Baptist: AIRFOR is also STAD 260 (MWC Championship site)
+PRANIK,NATCHA,Bethel: PRANIK is also STAD 274 (Nike practice facility)
+PITTSB,NEUTRB,Olivet: PITTSB is also STAD 254 (American Championship site)
+TROYST,HSNESM,DePauw: TROYST is also STAD 256 (Sun Belt Championship site). Not MEMPHI: MEMPHI_FIELD_big holds ILLINO textures

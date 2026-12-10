@@ -1,0 +1,31 @@
+{
+  "about": "sha256 of NCAA Football 14 (BLUS31159) game files, used to tell which base an install is. 'bases' lists every base the exact file was seen in. 'verified' is true only when the file was hashed in full on the build PC; false means the hash comes from a record (for example a console read over FTP) and could not be re-measured here. See docs/base-installs.md.",
+  "measured": "2026-11-29",
+  "files": [
+    { "file": "qkl_misc.ast", "size": 238393510, "sha256": "b1aeb971ca95e3000d61d636872e08fcdffad647231f50410d1df933ba976aed", "bases": ["stock"], "verified": false, "label": "stock disc (read from a PS3 over FTP on 2026-11-08; no copy on the build PC)" },
+
+    { "file": "qkl_boot.ast", "size": 86207654, "sha256": "7adf371407ed2e08e709c4de695d87af893252df87b0609282940d17337ecf1f", "bases": ["fcs"], "verified": true, "label": "FCS mod (FloridaMan's download)" },
+    { "file": "qkl_fe2ig.ast", "size": 3572993720, "sha256": "970dce9a8ee5ef83f2d58632421c662c3293be3a1b8b79ed1ada5903a8463e8a", "bases": ["fcs"], "verified": true, "label": "FCS mod (FloridaMan's drop, with the Pioneer League sets)" },
+    { "file": "qkl_fe2ig.ast", "size": 3572993056, "sha256": "38549d1fea2b758e681526288576c68f12d8b496a8408cb5435b7b696b456892", "bases": ["fcs"], "verified": true, "label": "FCS mod (older drop, before the Pioneer League sets)" },
+    { "file": "qkl_interface.ast", "size": 390458186, "sha256": "56959caeda695204ad215e92a799a2d546e88fc4c63ad1fa169d6070c2497433", "bases": ["fcs"], "verified": true, "label": "FCS mod (FloridaMan's drop)" },
+    { "file": "qkl_misc.ast", "size": 238393510, "sha256": "62376cb4da1a8cd1aafa5248927feaddb6a4bc9b47f7c04030644b208ed19af2", "bases": ["fcs"], "verified": true, "label": "FCS mod (FloridaMan's drop)" },
+    { "file": "qkl_stream.ast", "size": 1873364540, "sha256": "3cc70026989492c7c4812aded4d73a0c7488f9c2a32e52942ae119fa4e3a514a", "bases": ["fcs"], "verified": true, "label": "FCS mod drop and every FCS install measured; may also be the stock file (not confirmed, see docs/base-installs.md)" },
+
+    { "file": "qkl_boot.ast", "size": 86207654, "sha256": "1b867d752838c1da4c325d6736d073693a8670511b9598885868d676dda4bab3", "bases": ["fcs"], "verified": true, "label": "FCS mod with the FCS project's own edits (watermark, generic rosters)" },
+    { "file": "qkl_boot.ast", "size": 86207654, "sha256": "591b83ce8d386a7480b96fb6efb54f977217f1633769d32f08b3b733210bfcb4", "bases": ["fcs"], "verified": false, "label": "FCS mod with project edits, PS3 copy of 2026-11-03 (console record)" },
+    { "file": "qkl_fe2ig.ast", "size": 3572993720, "sha256": "bfcf2936e14b9a10a771801613ade34ffca68475f3325753c35fad72c3b083e6", "bases": ["fcs"], "verified": true, "label": "FCS mod with the FCS project's own edits (Recruit Overhaul, uniforms)" },
+    { "file": "qkl_fe2ig.ast", "size": 3572993720, "sha256": "5499ae6d94cf4a5dcf66515a8196f6ea4a15b3a95e2377424ebb45a838235edd", "bases": ["fcs"], "verified": false, "label": "FCS mod with project edits, 2026-11-04 build (NOTES.md record)" },
+    { "file": "qkl_fe2ig.ast", "size": 3572993056, "sha256": "c08ed38c34f872460047552c483101b1c50e231c09d2e851b0e924d805a6094b", "bases": ["fcs"], "verified": true, "label": "FCS mod with project edits, older build (an RPCS3 .prev copy)" },
+    { "file": "qkl_interface.ast", "size": 409530018, "sha256": "33270d35e04056b8ba71b48469b691de4cc747cef5dbb6fa1ee98c99b3ee6f2f", "bases": ["fcs"], "verified": true, "label": "FCS mod with the FCS project's own edits (logos)" },
+
+    { "file": "qkl_boot.ast", "size": 86338966, "sha256": "9f85e4b168b6d55ba135d7e9bed5d8711148b6dc51e952051854bb661acf8cc3", "bases": ["cfbr"], "verified": true, "label": "College Football Revamped V21 (read inside CFBR_PC_DISC_XB_EASY_INSTALLER_V21.pkg)" },
+    { "file": "qkl_fe2ig.ast", "size": 3602527385, "sha256": "ac0e42099b76acbe2bfda593f54a0854b6c32dc2251bfef56121550a8878c1e5", "bases": ["cfbr"], "verified": true, "label": "College Football Revamped V21 (pkg)" },
+    { "file": "qkl_interface.ast", "size": 376743255, "sha256": "4caa8f5dc1c226141d24cc70e363db834f8fe6e207fc5d6b649761a7482b43dd", "bases": ["cfbr"], "verified": true, "label": "College Football Revamped V21 (pkg)" },
+    { "file": "qkl_misc.ast", "size": 238393522, "sha256": "883d13e36cf45c8cfc6d4e7beff7d2cb3599dfc0cbc91601a47615c9b831cf75", "bases": ["cfbr"], "verified": true, "label": "College Football Revamped V21 (pkg)" },
+    { "file": "qkl_stream.ast", "size": 1891643296, "sha256": "6555ca30bebece60fa9dd8ac7c47740fd7448cc716f66afee759ae67720bde09", "bases": ["cfbr"], "verified": true, "label": "College Football Revamped V21 (pkg)" }
+  ],
+  "eboot": [
+    { "where": "disc", "size": 12985984, "sha256": "27fb330ac0134ed94ae3a7eb4f0096fc398e8752ed6d23ee41b32aa3cefe117a", "label": "disc 1.00 EBOOT.BIN (same in every disc folder measured)" },
+    { "where": "update", "size": 12972016, "sha256": "0fe9530fc77c7980e54a4d3c942c59d3b9130a1e80e27a6929b9e3a6f6b74e5a", "label": "1.02 update EBOOT.BIN (same in the RPCS3 install, the FCS drop and the CFBR V21 pkg)" }
+  ]
+}

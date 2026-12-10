@@ -1,0 +1,192 @@
+{
+  "key": "d3",
+  "about": "Everything that makes this build Division III. See divisions/README.md for what each part means and how to add a division.",
+
+  "identity": {
+    "titleId": "DIII00026",
+    "title": "D3 Football",
+    "wordLong": "DIVISION III",
+    "wordShort": "D3",
+    "wordSentence": "Division III",
+    "teamClassText": "D3 Football",
+    "saves": { "control": "D3CTRL", "roster": "D3FB2026", "rosterListName": "D3FB026" },
+    "dlcPrefix": "D3_DLC_",
+    "backupTag": "bak-d3",
+    "installerExe": "D3-Football-Installer.exe",
+    "installerBundle": "d3-installer.cjs",
+    "dataFolder": "D3-Football-data",
+    "dataZip": "D3-Football-data.zip",
+    "repo": "division-3-football-mod",
+    "toolName": "ncaa-14-d3-mod",
+    "leagueTool": "d3-league",
+    "introFile": "d3_intro",
+    "ps3": {
+      "about": "The real-PS3 (HEN/CFW) installer. dataName: the game-data folder the game creates itself on first boot (/dev_hdd0/game/<dataName>, holds the DLC); 9 letters or digits, not used before on that console. DIIIDATA2 is what Eric's PS3 runs (2026-12-02).",
+      "dataName": "DIIIDATA2",
+      "installerExe": "D3-Football-PS3-Installer.exe",
+      "installerBundle": "d3-ps3-installer.cjs"
+    }
+  },
+
+  "paths": {
+    "about": "Tokens: ${REPO} this repo, ${DESKTOP} the folder the repo sits in, ${HOME}, ${LOCALAPPDATA}, any environment variable, and the values in divisions/local.json. Relative paths are relative to the repo. A build folder can be redirected for a test build with DIVISION_BUILD_<NAME> (for example DIVISION_BUILD_FRONTEND).",
+    "roster": "${DESKTOP}/FCS/Rosters/d3-2026",
+    "simProject": "${DESKTOP}/football-sim-project",
+    "build": {
+      "uniforms": ".build/uniforms",
+      "uniformsRun": ".build/uniforms/d3",
+      "archiveXml": ".build/uniforms/archive-xml",
+      "ported": ".build/wpu",
+      "fields": ".build/fields",
+      "conference": ".build/conference",
+      "frontend": ".build/frontend", "trophies": ".build/trophies"
+    },
+    "gameCopy": "${HOME}/Games/D3 Football/D3 Football",
+    "rpcs3": "${RPCS3_ROOT}",
+    "baseGame": "${RPCS3_ROOT}/dev_hdd0/disc/BLUS31159-[NCAA Football 14]",
+    "modDrop": "${DESKTOP}/FCS/FCS/BLUS31159-[NCAA Football 14]",
+    "baseSave": "${LOCALAPPDATA}/ncaa-bridge/backups/2026-11-29-d3-proof-saves/BLUS31159-ROSTER-STABLEV1",
+    "researchSaves": {
+      "fcs2026": "${LOCALAPPDATA}/ncaa-bridge/backups/2026-11-29-d3-proof-saves/BLUS31159-ROSTER-FCS2026",
+      "fbs": "${DESKTOP}/BLUS31159-ROSTER-PHOENIX26/BLUS31159-ROSTER-PHOENIX26",
+      "fcsDynasty": "${LOCALAPPDATA}/ncaa-bridge/backups/2026-11-29-d3-proof-saves/BLUS31159-DYNASTY-2"
+    }
+  },
+
+  "files": {
+    "about": "File names inside the roster folder.",
+    "teams": "research/d3-teams-locked.csv",
+    "uniformResearch": "research/d3-uniforms.csv",
+    "logos": "research/d3-logos.csv",
+    "hosts": "config/d3_hosts.csv",
+    "generatedUniforms": "d3-uniforms.csv",
+    "conferenceLogos": "logos/conf"
+  },
+
+  "conferences": [
+    { "key": "WIAC", "name": "Wisconsin Intercollegiate Athletic Conference", "cnam": "WIAC", "short": "WIAC", "logo": "wiac" },
+    { "key": "ASC", "name": "American Southwest Conference", "cnam": "ASC", "short": "ASC", "logo": "asc" },
+    { "key": "CC", "name": "Centennial Conference", "cnam": "Centennial", "short": "CENTENNIAL", "logo": "centennial" },
+    { "key": "NESCAC", "name": "New England Small College Athletic Conference", "cnam": "NESCAC", "short": "NESCAC", "logo": "nescac" },
+    { "key": "OAC", "name": "Ohio Athletic Conference", "cnam": "OAC", "short": "OAC", "logo": "oac" },
+    { "key": "MIAA", "name": "Michigan Intercollegiate Athletic Association", "cnam": "MIAA", "short": "MIAA", "logo": "miaa" },
+    { "key": "E8", "name": "Empire 8", "cnam": "Empire 8", "short": "E8", "logo": "empire8" },
+    { "key": "CCIW", "name": "College Conference of Illinois and Wisconsin", "cnam": "CCIW", "short": "CCIW", "logo": "cciw" },
+    { "key": "NJAC", "name": "New Jersey Athletic Conference", "cnam": "NJAC", "short": "NJAC", "logo": "njac" },
+    { "key": "NCAC", "name": "North Coast Athletic Conference", "cnam": "NCAC", "short": "NCAC", "logo": "ncac", "logoOnWhite": true },
+    { "key": "SAA", "name": "Southern Athletic Association", "cnam": "SAA", "short": "SAA", "logo": "saa" },
+    { "key": "NEWMAC", "name": "New England Women's and Men's Athletic Conference", "cnam": "NEWMAC", "short": "NEWMAC", "logo": "newmac" },
+    { "key": "PAC", "name": "Presidents' Athletic Conference", "cnam": "Presidents' AC", "short": "PAC", "logo": "pac" }
+  ],
+  "conferencePatchMode": "ink",
+
+  "atLarge": {
+    "about": "Optional. The group of teams picked outside whole conferences. Leave the whole block out for a division without one.",
+    "key": "AL",
+    "name": "at-large",
+    "cnam": "Independents",
+    "short": "ATLARGE",
+    "label": "At-large",
+    "cardTitle": "At-Large Teams",
+    "cardWord": "AT-LARGE",
+    "logoWord": "INDEPENDENTS"
+  },
+
+  "layouts": {
+    "default": "slots12",
+    "slots12": {
+      "note": "the 12 schedulable slots; ASC+SAA and Empire 8+NEWMAC share a slot as divisions",
+      "cgidNote": " (CGID 14 is the template's WAC slot)",
+      "slots": [
+        { "cgid": 0, "cnam": "ASC-SAA", "members": [ { "key": "ASC", "dgid": 6 }, { "key": "SAA", "dgid": 7 } ], "style": "UnevenDivsStyle", "largerLogo": [ "SAA" ] },
+        { "cgid": 1, "members": [ { "key": "NJAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 2, "members": [ { "key": "WIAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 3, "members": [ { "key": "CC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 4, "members": [ { "key": "NESCAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 5, "members": [ { "key": "AL" } ], "style": "" },
+        { "cgid": 7, "members": [ { "key": "OAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 9, "members": [ { "key": "MIAA" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 10, "members": [ { "key": "CCIW" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 11, "cnam": "Empire 8-NEWMAC", "members": [ { "key": "E8", "dgid": 4 }, { "key": "NEWMAC", "dgid": 5 } ], "style": "EvenDivsNoProtectedRivalsStyle", "largerLogo": [ "E8" ] },
+        { "cgid": 13, "members": [ { "key": "PAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" },
+        { "cgid": 14, "members": [ { "key": "NCAC" } ], "style": "NoDivsAllConfOppsPlayedStyle" }
+      ]
+    },
+    "brief14": {
+      "note": "one conference per CGID 0..13 (6, 8, 12 are unproven FCS-league slots), at-large on 5",
+      "cgidRange": [ 0, 13 ],
+      "slots": [
+        { "cgid": 0, "members": [ { "key": "WIAC" } ] }, { "cgid": 1, "members": [ { "key": "ASC" } ] },
+        { "cgid": 2, "members": [ { "key": "CC" } ] }, { "cgid": 3, "members": [ { "key": "NESCAC" } ] },
+        { "cgid": 4, "members": [ { "key": "OAC" } ] }, { "cgid": 5, "members": [ { "key": "AL" } ] },
+        { "cgid": 6, "members": [ { "key": "MIAA" } ] }, { "cgid": 7, "members": [ { "key": "E8" } ] },
+        { "cgid": 8, "members": [ { "key": "CCIW" } ] }, { "cgid": 9, "members": [ { "key": "NJAC" } ] },
+        { "cgid": 10, "members": [ { "key": "NCAC" } ] }, { "cgid": 11, "members": [ { "key": "SAA" } ] },
+        { "cgid": 12, "members": [ { "key": "NEWMAC" } ] }, { "cgid": 13, "members": [ { "key": "PAC" } ] }
+      ]
+    }
+  },
+
+  "unusedSlots": {
+    "about": "What happens to real team slots (the game has 126) that the team list does not fill. Division III fills all 126, so nothing here is used for it. See divisions/README.md, 'Fewer than 126 teams'.",
+    "treatment": "filler",
+    "cgid": 5,
+    "name": "Open Slot",
+    "abbr": "OS",
+    "nickname": "Open",
+    "primary": "#555555",
+    "secondary": "#FFFFFF"
+  },
+
+  "sources": {
+    "statsHub": "/stats/football/d3",
+    "masseyId": 11620,
+    "pollColumns": [ "d3football_rank", "afca_rank" ],
+    "pollNames": "d3football.com/AFCA"
+  },
+
+  "ratings": {
+    "about": "Rating scale of the roster build (roster tools, tools/fcs/ratings.py). The FCS build's values are in that file's comments.",
+    "base": 58.0,
+    "span": 14.0,
+    "softCeil": 80.0,
+    "softKeep": 0.6,
+    "backupCap": 71,
+    "freshCap": [ 63, 67 ],
+    "leaderFloor": [ 80, 77, 74 ],
+    "tierCut": [ 15, 70 ],
+    "tier": { "high": [ [ 88, 1 ], [ 80, 6 ] ], "avg": [ [ 84, 1 ], [ 78, 6 ] ], "low": [ [ 80, 1 ], [ 74, 5 ] ] }
+  },
+
+  "ported": [
+    { "team": "William Paterson", "csat": "OLDDOM", "why": "finished Xbox 360 art was made for the Old Dominion slot",
+      "uniforms": "skip", "uniformsNote": "ported set (.build/wpu), reuses stock OLDDOM_* names",
+      "archiveXml": ".build/uniforms/wpu/OLDDOM_Pack0_MixAndMatch.XML" },
+    { "team": "Saint Francis", "csat": "WMICHI", "why": "its FCS-mod slot (TGID 113, CSAT WMICHI in BLUS31159-ROSTER-FCS2026)" }
+  ],
+
+  "payload": {
+    "about": "What installer/gather.mjs adds to or changes in the payload beyond the tools' outputs. Paths are relative to the repo. 'side' steps are not packed into the exe: build.mjs puts them in the data folder.",
+    "logos": { "scorebug": true, "ddsOverrides": [ { "team": "William Paterson", "dds": ".build/wpu/WPUXXX-set/WPU_MENU_LOGO_512_DXT5.dds" } ] },
+    "conference": { "shared": "combined" },
+    "frontend": { "hold": [] },
+    "uniforms": { "extraSets": [
+      { "from": ".build/wpu/WPUXXX-set", "folder": "WPU", "match": "^OLDDOM_(?!JERSEY_2013_ORNG_).*\\.AST$" },
+      { "from": ".build/uniforms/wpu", "folder": "WPU", "match": "^OLDDOM_.*\\.(ast|AST|XML)$" }
+    ] },
+    "side": [ "uniforms", "fields" ]
+  },
+
+  "fieldSamples": [ "Mount Union", "Wisconsin-Whitewater", "Mary Hardin-Baylor", "William Paterson", "McDaniel", "Saint Francis", "Johns Hopkins", "Bowdoin", "Muskingum", "Washington (St. Louis)", "Trinity (TX)", "Linfield" ],
+
+  "frontend": {
+    "about": "Art choices of the front end. Team names are the team list's. The numbers of teams and conferences are never written here: they are counted.",
+    "titleStickers": [ { "team": "William Paterson", "size": 215, "angle": -7 }, { "team": "Saint Francis", "size": 185, "angle": 8 } ],
+    "featuredFirst": [ "William Paterson", "Saint Francis" ],
+    "leagueCard2": { "subtitle": "WILLIAM PATERSON  ·  SAINT FRANCIS", "featured": [ "Saint Francis", "William Paterson" ] },
+    "menuTiles": { "100": "Mount Union", "101": "North Central (IL)", "103": "Wisconsin-Whitewater", "104": "Mary Hardin-Baylor", "105": "Saint John's (MN)", "106": "William Paterson", "107": "Saint Francis", "108": "Johns Hopkins" },
+    "introTilesPerRow": 7,
+    "introQuality": 32,
+    "newsGridColumns": 5
+  }
+}

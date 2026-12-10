@@ -1,0 +1,9 @@
+{
+  "files": [
+    { "file": "a.ast", "size": 10, "sha256": "aa00000000000000000000000000000000000000000000000000000000000001", "bases": ["stock"], "verified": true, "label": "a stock" },
+    { "file": "b.ast", "size": 20, "sha256": "bb00000000000000000000000000000000000000000000000000000000000001", "bases": ["stock", "fcs"], "verified": false, "label": "b stock, also in fcs" },
+    { "file": "a.ast", "size": 10, "sha256": "aa00000000000000000000000000000000000000000000000000000000000002", "bases": ["fcs"], "verified": true, "label": "a fcs" },
+    { "file": "a.ast", "size": 11, "sha256": "aa00000000000000000000000000000000000000000000000000000000000003", "bases": ["cfbr"], "verified": true, "label": "a cfbr" },
+    { "file": "b.ast", "size": 21, "sha256": "bb00000000000000000000000000000000000000000000000000000000000003", "bases": ["cfbr"], "verified": true, "label": "b cfbr" }
+  ]
+}

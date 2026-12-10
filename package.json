@@ -1,0 +1,30 @@
+{
+  "name": "naia-football-mod",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NAIA Football: an NAIA football mod for NCAA Football 14 (PS3), in RPCS3. Fan project, not affiliated with EA or the NAIA.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ericfox5/naia-football-mod.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node -e \"require('fs').mkdirSync('.scratch',{recursive:true})\" && node --experimental-transform-types --no-warnings --test \"installer/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "gather": "node installer/gather.mjs",
+    "build": "node installer/build.mjs --wizard",
+    "build:cli": "node installer/build.mjs",
+    "build:bundle": "node installer/build.mjs --no-exe",
+    "build:wizard": "node installer/build.mjs --wizard --no-release"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6",
+    "resedit": "^3.1.1",
+    "typescript": "^7.0.2"
+  }
+}

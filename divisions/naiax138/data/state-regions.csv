@@ -1,0 +1,27 @@
+# State -> region of the high-school stadium models (NE, MW, NW, SE, SW). States shared with Division II/III keep their region there; new: Montana, Idaho (NW), California, Arizona, Louisiana (SW). No NAIA program is in the Northeast, so Ohio, Michigan, Kentucky and Virginia take the Northeast models (the league check wants all 11 models in use).
+state,region
+Alabama,SE
+Arizona,SW
+Arkansas,SW
+California,SW
+Florida,SE
+Georgia,SE
+Idaho,NW
+Illinois,MW
+Indiana,MW
+Iowa,NW
+Kansas,SW
+Kentucky,NE
+Louisiana,SW
+Michigan,NE
+Missouri,MW
+Montana,NW
+Nebraska,NW
+North Dakota,NW
+Ohio,NE
+Oklahoma,SW
+Oregon,NW
+South Dakota,NW
+Tennessee,SE
+Texas,SW
+Virginia,NE

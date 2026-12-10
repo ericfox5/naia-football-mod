@@ -1,0 +1,62 @@
+{
+  "about": "What each division calls the game's trophies and what picture each one shows. Keyed by the stock TRPY.TSAN key (stable) with the picture id (TRPY.TIID = TROPHYLOGOS slot) beside it; yraw = the award's YRAW.POAT (its short-name row). name (TRPY.TNME) <= 32 chars, short (YRAW.PAWN, career award lists) <= 11, desc (TRPY.TRDS) <= 254. {X} = the division's short word (D2, D3, FCS), {W} = its long word (Division II, Division III, FCS). art: icon = a PNG of Eric's set (College-Football-Award-Icons-24), plaque = new plaque text ('|' = line break; absent = keep the icon's own plaque); keep = the stock game picture stays; ncaa = the drawn NCAA-style championship trophy. 'provisional' marks art that only stands in until a matching picture exists.",
+  "iconDir": "${HOME}/Downloads/College-Football-Award-Icons-24",
+  "divisions": {
+    "d2": { "X": "D2", "W": "Division II" },
+    "d3": { "X": "D3", "W": "Division III" },
+    "fcs": { "X": "FCS", "W": "FCS" }
+  },
+  "awards": [
+    { "tsan": "NATCHAMPXXXX", "tiid": 61, "yraw": null,
+      "all": { "name": "NCAA {W} Championship", "desc": "The NCAA {W} Football Championship trophy is awarded to the national champion, the winner of the {W} championship game.", "art": { "ncaa": true } } },
+
+    { "tsan": "HEISMANXXXXX", "tiid": 19, "yraw": 0,
+      "d2": { "name": "Harlon Hill Trophy", "short": "Harlon Hill", "desc": "The Harlon Hill Trophy is presented annually to the most outstanding player in NCAA Division II football.", "art": { "icon": "Lou-Groza-Award.png", "plaque": "HARLON HILL|TROPHY", "gold": true, "provisional": true } },
+      "d3": { "name": "Gagliardi Trophy", "short": "Gagliardi", "desc": "The Gagliardi Trophy is presented annually to the most outstanding player in NCAA Division III football.", "art": { "icon": "Paul-Hornung-Award.png", "plaque": "GAGLIARDI TROPHY", "box": [372, 1032, 554, 102], "etch": [538, 196, 744, 378], "etchText": "{X}", "provisional": true } },
+      "fcs": { "name": "Walter Payton Award", "short": "Payton", "desc": "The Walter Payton Award is presented annually to the most outstanding offensive player in FCS football.", "art": { "icon": "Walter-Payton-Award-FCS.png" } } },
+
+    { "tsan": "BEDNARIKXXXX", "tiid": 42, "yraw": 3,
+      "d2": { "name": "Cliff Harris Award", "short": "C. Harris", "desc": "The Cliff Harris Award is presented annually to the top defensive player in small-college football.", "art": { "icon": "Lott-IMPACT-Trophy.png", "plaque": "CLIFF HARRIS|AWARD" } },
+      "d3": { "name": "Cliff Harris Award", "short": "C. Harris", "desc": "The Cliff Harris Award is presented annually to the top defensive player in small-college football.", "art": { "icon": "Lott-IMPACT-Trophy.png", "plaque": "CLIFF HARRIS|AWARD" } },
+      "fcs": { "name": "Buck Buchanan Award", "short": "Buchanan", "desc": "The Buck Buchanan Award is presented annually to the most outstanding defensive player in FCS football.", "art": { "icon": "Buck-Buchanan-Award-FCS-Concept.png" } } },
+
+    { "tsan": "OLOFTHEYEARX", "tiid": 47, "yraw": 9,
+      "d2": { "name": "Gene Upshaw Award", "short": "Upshaw", "desc": "The Gene Upshaw Award is presented annually to the top lineman in NCAA Division II football.", "art": { "icon": "Outland-Trophy.png", "plaque": "GENE UPSHAW|AWARD" } },
+      "all": { "name": "{X} O-Lineman of the Year", "short": "Top OL", "desc": "Presented annually to the most outstanding interior lineman in {W} football.", "art": { "icon": "Outland-Trophy.png", "plaque": "{X} OFFENSIVE LINEMAN|OF THE YEAR" } } },
+
+    { "tsan": "CHCOFTHEYEAR", "tiid": 40, "yraw": 17,
+      "fcs": { "name": "Eddie Robinson Award", "short": "E. Robinson", "desc": "The Eddie Robinson Award is presented annually to the FCS Coach of the Year.", "art": { "icon": "Eddie-Robinson-Award-FCS.png" } },
+      "all": { "name": "AFCA {X} Coach of the Year", "short": "AFCA Coach", "desc": "The American Football Coaches Association presents this award annually to the {W} Coach of the Year.", "art": { "keep": true } } },
+
+    { "tsan": "MAXWELLXXXXX", "tiid": 46, "yraw": 1,
+      "all": { "name": "{X} Player of the Year", "short": "Top Player", "desc": "Presented annually to the {W} Player of the Year.", "art": { "icon": "Maxwell-Award.png", "plaque": "{X} PLAYER|OF THE YEAR" } } },
+    { "tsan": "WALTERCAMPXX", "tiid": 54, "yraw": 2,
+      "all": { "name": "{X} Offensive Player of the Year", "short": "Top Offense", "desc": "Presented annually to the most outstanding offensive player in {W} football.", "art": { "icon": "Walter-Camp-Award.png", "plaque": "{X} OFFENSIVE PLAYER|OF THE YEAR" } } },
+    { "tsan": "NAGURSKIXXXX", "tiid": 55, "yraw": 4,
+      "all": { "name": "{X} Defensive Player of the Year", "short": "Top Defense", "desc": "Presented annually to the most outstanding defensive player in {W} football.", "art": { "icon": "Bronko-Nagurski-Trophy.png", "plaque": "{X} DEFENSIVE PLAYER|OF THE YEAR" } } },
+    { "tsan": "DAVEYOBRIENX", "tiid": 49, "yraw": 5,
+      "all": { "name": "{X} Quarterback of the Year", "short": "Top QB", "desc": "Presented annually to the most outstanding quarterback in {W} football.", "art": { "icon": "Davey-OBrien-Award.png", "plaque": "{X} QUARTERBACK|OF THE YEAR" } } },
+    { "tsan": "DOAKWALKERXX", "tiid": 50, "yraw": 6,
+      "all": { "name": "{X} Running Back of the Year", "short": "Top RB", "desc": "Presented annually to the most outstanding running back in {W} football.", "art": { "icon": "Doak-Walker-Award.png", "plaque": "{X} RUNNING BACK|OF THE YEAR" } } },
+    { "tsan": "WROFTHEYEARX", "tiid": 52, "yraw": 7,
+      "all": { "name": "{X} Wide Receiver of the Year", "short": "Top WR", "desc": "Presented annually to the most outstanding wide receiver in {W} football.", "art": { "icon": "Biletnikoff-Award.png", "plaque": "{X} WIDE RECEIVER|OF THE YEAR" } } },
+    { "tsan": "TEOFTHEYEARX", "tiid": 115, "yraw": 8,
+      "all": { "name": "{X} Tight End of the Year", "short": "Top TE", "desc": "Presented annually to the most outstanding tight end in {W} football.", "art": { "icon": "John-Mackey-Award.png", "plaque": "{X} TIGHT END|OF THE YEAR", "box": [372, 996, 511, 169] } } },
+    { "tsan": "RIMINGTONXXX", "tiid": 116, "yraw": 10,
+      "all": { "name": "{X} Center of the Year", "short": "Top C", "desc": "Presented annually to the most outstanding center in {W} football.", "art": { "icon": "Rimington-Trophy.png", "plaque": "{X} CENTER|OF THE YEAR" } } },
+    { "tsan": "LOMBARDIXXXX", "tiid": 43, "yraw": 11,
+      "all": { "name": "{X} D-Lineman of the Year", "short": "Top DL", "desc": "Presented annually to the most outstanding defensive lineman in {W} football.", "art": { "icon": "Ted-Hendricks-Award.png", "plaque": "{X} DEFENSIVE|LINEMAN|OF THE YEAR", "box": [484, 832, 286, 208] } } },
+    { "tsan": "LBOFTHEYEARX", "tiid": 45, "yraw": 12,
+      "all": { "name": "{X} Linebacker of the Year", "short": "Top LB", "desc": "Presented annually to the most outstanding linebacker in {W} football.", "art": { "icon": "Butkus-Award.png", "plaque": "{X} LINEBACKER|OF THE YEAR" } } },
+    { "tsan": "JIMTHORPEXXX", "tiid": 41, "yraw": 13,
+      "all": { "name": "{X} Defensive Back of the Year", "short": "Top DB", "desc": "Presented annually to the most outstanding defensive back in {W} football.", "art": { "icon": "Jim-Thorpe-Award.png", "plaque": "{X} DEFENSIVE BACK|OF THE YEAR" } } },
+    { "tsan": "LOUGROZAXXXX", "tiid": 44, "yraw": 14,
+      "all": { "name": "{X} Kicker of the Year", "short": "Top K", "desc": "Presented annually to the most outstanding place kicker in {W} football.", "art": { "icon": "Ray-Guy-Award.png", "plaque": "{X} KICKER|OF THE YEAR" } } },
+    { "tsan": "POFTHEYEARXX", "tiid": 48, "yraw": 15,
+      "all": { "name": "{X} Punter of the Year", "short": "Top P", "desc": "Presented annually to the most outstanding punter in {W} football.", "art": { "icon": "Ray-Guy-Award.png", "plaque": "{X} PUNTER|OF THE YEAR" } } },
+    { "tsan": "RETOFTHEYEAR", "tiid": 114, "yraw": 16,
+      "all": { "name": "{X} Returner of the Year", "short": "Top KR", "desc": "Presented annually to the most outstanding kick and punt returner in {W} football.", "art": { "icon": "Jerry-Rice-Award-FCS.png", "plaque": "{X} RETURN SPECIALIST|OF THE YEAR" } } },
+    { "tsan": "ASCOFTHEYEAR", "tiid": 9, "yraw": 18,
+      "all": { "name": "{X} Assistant Coach of the Year", "short": "Top Asst", "desc": "Presented annually to the most outstanding assistant coach in {W} football.", "art": { "keep": true } } }
+  ]
+}

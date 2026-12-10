@@ -1,0 +1,43 @@
+# End zone words where the plain upper-case name does not fit (15 characters) or reads badly. First pass 2026-12-08: review against the real end zones in research stadium notes.
+kind,key,text
+school,Saint Mary-of-the-Woods,THE WOODS
+school,Oklahoma Panhandle State,PANHANDLE STATE
+school,Union Commonwealth,UNION
+school,Kentucky Christian,KCU
+school,MidAmerica Nazarene,MIDAMERICA
+school,Saint Francis (IN),SAINT FRANCIS
+school,St. Francis (IL),ST. FRANCIS
+school,Louisiana Christian,LCU
+school,Webber International,WEBBER
+school,Georgetown (KY),GEORGETOWN
+school,Cumberland (TN),CUMBERLAND
+school,Cumberlands (KY),CUMBERLANDS
+school,Bethel (TN),BETHEL
+school,Bethel (KS),BETHEL
+school,Bethany (KS),BETHANY
+school,Carroll (MT),CARROLL
+school,Simpson (CA),SIMPSON
+school,Northwestern (IA),NORTHWESTERN
+school,Concordia (NE),CONCORDIA
+school,Benedictine (KS),BENEDICTINE
+school,Southwestern (KS),SOUTHWESTERN
+school,Saint Mary (KS),SAINT MARY
+school,Ottawa (KS),OTTAWA
+school,Marian (IN),MARIAN
+school,St. Thomas (FL),ST. THOMAS
+school,MSU-Northern,MSU-NORTHERN
+school,Valley City State,VALLEY CITY
+school,College of Idaho,YOTES
+school,Florida Memorial,FLA MEMORIAL
+school,Arizona Christian,ACU
+school,Central Methodist,CMU
+school,Arkansas Baptist,ABC
+school,Calumet St. Joseph,CALUMET
+school,Our Lady of the Lake,OLLU
+school,Bismarck State,BISMARCK STATE
+school,Missouri Baptist,MOBAP
+school,Indiana Wesleyan,IWU
+school,Olivet Nazarene,OLIVET
+nickname,Battlin' Bears,BATTLIN BEARS
+nickname,Fighting Saints,SAINTS
+nickname,Fighting Tigers,TIGERS

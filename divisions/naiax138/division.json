@@ -1,0 +1,470 @@
+{
+  "key": "naiax138",
+  "about": "NAIA Football: every NAIA football program of the 2026 season (96) plus the seven programs that start in 2027 (Eric, 2026-12-08: 103 teams) on the 14Forever engine (138 team slots, playoff bracket). Started 2026-12-08, static build only: nothing installed, nothing published. Title id NAIA00026 (proposed; Eric has not confirmed the name or the id). 35 of the 138 slots hold no team (Open Slot rows on the Independents slot).",
+  "identity": {
+    "titleId": "NAIA00026",
+    "title": "NAIA Football",
+    "wordLong": "NAIA",
+    "wordShort": "NAIA",
+    "wordSentence": "NAIA",
+    "nationalTitle": "NAIA National Championship",
+    "teamClassText": "NAIA Football",
+    "saves": {
+      "control": "NAIACTL",
+      "roster": "NAIAFB138",
+      "rosterListName": "NAIA138"
+    },
+    "dlcPrefix": "NAIA_DLC_",
+    "backupTag": "bak-naia",
+    "installerExe": "NAIA-Football-Installer.exe",
+    "installerBundle": "naia-installer.cjs",
+    "dataFolder": "NAIA-Football-data",
+    "dataZip": "NAIA-Football-data.zip",
+    "repo": "naia-football-mod",
+    "toolName": "ncaa-14-naia-mod",
+    "leagueTool": "naia-league",
+    "introFile": "naia_intro",
+    "uniformYear": "2032",
+    "ps3": {
+      "about": "The real-PS3 (HEN/CFW) installer; see divisions/d3/division.json. NAIADATA1 is new (NAIA Football has not run on a PS3).",
+      "dataName": "NAIADATA1",
+      "installerExe": "NAIA-Football-PS3-Installer.exe",
+      "installerBundle": "naia-ps3-installer.cjs"
+    }
+  },
+  "install": {
+    "about": "The wizard installer's engine build (installer/src/engine.ts, tools/engine/build-pack.mjs; same shape as divisions/d2x160). 2026-12-10 (1.0.0 build, the 1.0.0 build folder): copy.* name the release copy = the NAIA test copy made release-ready IN PLACE (NAIA is already NAIA00026, so nothing is retitled, as D2 2.0.x): every file brought to the PS3's live NAIA set (PC vs PS3 table logs/pc-vs-ps3-after.tsv in that folder), the hard-linked files replaced by own copies (link count 1), PS3_UPDATE moved out of the game folder, roster save = the staged NAIA00026-ROSTER-NAIAFB138 beside the game folder (USR-DATA 7f3ee05a: team ratings = the game's own values), qkl_boot 188cca46 (the same ratings in the built-in roster). Manifest of the release set: release-manifest.tsv in that folder (851 files). eboot: naia-138-c10 = c9 + the plain neutral end-zone word + the Create-A-Player school-count word (the two words the PS3 program n5p adds to c9 besides its console-only build). No install.online block on purpose: NAIA has no online league, so the wizard shows no league text or field. No repairSaves in 1.0.0: there is no earlier NAIA release, so there are no saves to repair (D3 2.0.0 made the same call).",
+    "base": "NCAA Football 14 (BLUS31159) with update 1.02, with or without mods",
+    "identity": {
+      "titleId": "NAIA00026",
+      "title": "NAIA Football"
+    },
+    "dataName": "NAIA-Football-data",
+    "credits": [
+      "NAIA Football is made by Eric Fox. Game engine: 14Forever by Fang, used and shared with his permission; 14Forever is built on College Football Revamped.",
+      "Not affiliated with or endorsed by the NAIA, its conferences or its member schools.",
+      "Title lettering: Alfa Slab One by JM Sole (SIL Open Font License)."
+    ],
+    "copy": {
+      "disc": "${HOME}/Games/NAIA Football 138/NAIA Football 138",
+      "hdd": "${RPCS3_ROOT}/dev_hdd0/game/NAIA00026",
+      "hddInclude": [
+        "PARAM.SFO",
+        "ICON0.PNG",
+        "PIC1.PNG",
+        "PS3LOGO.DAT",
+        "TROPDIR",
+        "USRDIR/EBOOT.BIN",
+        "USRDIR/exp138_recruit_names.bin",
+        "USRDIR/DLC"
+      ],
+      "saves": [
+        "${HOME}/Games/NAIA Football 138/savedata/NAIA00026-ROSTER-NAIAFB138"
+      ]
+    },
+    "eboot": "${NAIA_WORK}/engine/naia-138-c10.elf"
+  },
+  "paths": {
+    "about": "Roster root, base and every build folder are on ${NAIA_WORK} (new folders only). gameCopy is the future test copy (does not exist yet: the league tools then read the base game archives, a pristine copy of 14Forever's qkl_boot/qkl_misc).",
+    "roster": "${NAIA_WORK}/Rosters/naia-2026",
+    "simProject": "${DESKTOP}/football-sim-project",
+    "build": {
+      "uniforms": ".build/uniforms",
+      "uniformsRun": "${NAIA_WORK}/build/uniforms/run",
+      "archiveXml": "${NAIA_WORK}/build/uniforms/archive-xml",
+      "ported": "${NAIA_WORK}/build/ported",
+      "fields": "${NAIA_WORK}/build/fields",
+      "conference": "${NAIA_WORK}/build/conference",
+      "frontend": "${NAIA_WORK}/build/frontend",
+      "trophies": "${NAIA_WORK}/build/trophies"
+    },
+    "gameCopy": "${HOME}/Games/NAIA Football 138/NAIA Football 138",
+    "rpcs3": "${RPCS3_ROOT}",
+    "baseGame": "${NAIA_WORK}/Rosters/naia-2026/base/game",
+    "modDrop": "${DESKTOP}/FCS/FCS/BLUS31159-[NCAA Football 14]",
+    "baseSave": "${NAIA_WORK}/Rosters/naia-2026/base/BLUS31159-ROSTER-F138BASE",
+    "researchSaves": {
+      "fcs2026": "${LOCALAPPDATA}/ncaa-bridge/backups/2026-11-29-d3-proof-saves/BLUS31159-ROSTER-FCS2026",
+      "fbs": "${DESKTOP}/BLUS31159-ROSTER-PHOENIX26/BLUS31159-ROSTER-PHOENIX26",
+      "fcsDynasty": "${LOCALAPPDATA}/ncaa-bridge/backups/2026-11-29-d3-proof-saves/BLUS31159-DYNASTY-2"
+    }
+  },
+  "files": {
+    "about": "File names inside the roster folder.",
+    "teams": "research/naia-teams-locked.csv",
+    "uniformResearch": "research/naia-uniforms.csv",
+    "logos": "research/naia-logos.csv",
+    "hosts": "config/naia_hosts.csv",
+    "generatedUniforms": "naia-uniforms.csv",
+    "conferenceLogos": "logos/conf"
+  },
+  "conferences": [
+    {
+      "key": "FRON",
+      "name": "Frontier Conference",
+      "cnam": "Frontier",
+      "short": "FRONTIER",
+      "logo": "frontier"
+    },
+    {
+      "key": "HEART",
+      "name": "Heart of America Athletic Conference",
+      "cnam": "Heart of America",
+      "short": "HEART",
+      "logo": "heart"
+    },
+    {
+      "key": "GPAC",
+      "name": "Great Plains Athletic Conference",
+      "cnam": "GPAC",
+      "short": "GPAC",
+      "logo": "gpac"
+    },
+    {
+      "key": "MSFA",
+      "name": "Mid-States Football Association",
+      "cnam": "Mid-States",
+      "short": "MSFA",
+      "logo": "msfa"
+    },
+    {
+      "key": "SUN",
+      "name": "The Sun Conference",
+      "cnam": "Sun Conference",
+      "short": "SUN",
+      "logo": "sun"
+    },
+    {
+      "key": "KCAC",
+      "name": "Kansas Collegiate Athletic Conference",
+      "cnam": "KCAC",
+      "short": "KCAC",
+      "logo": "kcac"
+    },
+    {
+      "key": "MSC",
+      "name": "Mid-South Conference",
+      "cnam": "Mid-South",
+      "short": "MSC",
+      "logo": "msc"
+    },
+    {
+      "key": "SAC",
+      "name": "Sooner Athletic Conference",
+      "cnam": "Sooner",
+      "short": "SOONER",
+      "logo": "sac"
+    },
+    {
+      "key": "AAC",
+      "name": "Appalachian Athletic Conference",
+      "cnam": "Appalachian",
+      "short": "AAC",
+      "logo": "aac"
+    }
+  ],
+  "conferenceOrderNote": "Order = 2026 strength by playoff field and final poll (Frontier and Heart each had two top-eight teams). No Massey table: masseyratings.com refused scripted access on 2026-12-08 (HTTP 403), and it was not routed around.",
+  "conferencePatchMode": "ink",
+  "atLarge": {
+    "about": "Faulkner and Andrew (2026 independents; both join the Appalachian Athletic Conference in 2027) and the 2027 programs with no football league announced.",
+    "key": "IND",
+    "name": "Independent",
+    "cnam": "Independents",
+    "short": "IND",
+    "label": "Independents",
+    "cardTitle": "Independents",
+    "cardWord": "INDEPENDENT",
+    "logoWord": "INDEPENDENTS"
+  },
+  "layouts": {
+    "default": "slots12",
+    "slots12": {
+      "note": "103 teams (2026-12-08; 96 of 2026 plus the seven 2027 programs). The dynasty template ties bowls to all 12 conference slots, so all 12 are used: 11 for the nine real leagues plus Independents. The real playoff gives 13 automatic bids, one per league or division; the engine gives a bid per conference slot, so the Frontier and the Heart are each seated as two slots (East/West, North/South: 11 bid units instead of 9). KCAC (Bissell/Kessinger) and the Mid-States (Mideast/Midwest) keep one slot with their two real divisions, the slots where two-division play is proven (CGID 0 and 11 as in Division III). Independents (CGID 5): Faulkner, Andrew, the 2027 programs without an announced football league (Manchester, Stillman, Wilberforce) and the 35 Open Slot rows.",
+      "cgidNote": " (CGID 5 is the template's Independents slot, CGID 14 its WAC slot)",
+      "risks": [
+        "35 Open Slot rows on CGID 5 with the five independents (40 teams in Independents): D3-230 has 41 there, static only; nothing booted.",
+        "KCAC and Mid-States divisions play a week-16 title game in the engine; the real leagues do not (each division has its own automatic bid).",
+        "CGID 14 (Appalachian): in D2-160 the stock game cancelled the title game of the conference on CGID 14 (cause unknown); the Appalachian has no title game, so only the automatic bid of that slot is at stake.",
+        "Frontier East/West and Heart North/South as separate slots: their real cross-division games are scheduled as non-conference games."
+      ],
+      "slots": [
+        {
+          "cgid": 0,
+          "members": [
+            {
+              "key": "KCAC",
+              "division": "Bissell",
+              "dgid": 6
+            },
+            {
+              "key": "KCAC",
+              "division": "Kessinger",
+              "dgid": 7
+            }
+          ],
+          "style": "EvenDivsNoProtectedRivalsStyle"
+        },
+        {
+          "cgid": 1,
+          "members": [
+            {
+              "key": "GPAC"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 2,
+          "members": [
+            {
+              "key": "SAC"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 3,
+          "members": [
+            {
+              "key": "SUN"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 4,
+          "cnam": "Heart North",
+          "members": [
+            {
+              "key": "HEART",
+              "division": "North"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 5,
+          "members": [
+            {
+              "key": "IND"
+            }
+          ],
+          "style": ""
+        },
+        {
+          "cgid": 7,
+          "cnam": "Heart South",
+          "members": [
+            {
+              "key": "HEART",
+              "division": "South"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 9,
+          "cnam": "Frontier East",
+          "members": [
+            {
+              "key": "FRON",
+              "division": "East"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 10,
+          "cnam": "Frontier West",
+          "members": [
+            {
+              "key": "FRON",
+              "division": "West"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 11,
+          "members": [
+            {
+              "key": "MSFA",
+              "division": "Mideast",
+              "dgid": 4
+            },
+            {
+              "key": "MSFA",
+              "division": "Midwest",
+              "dgid": 5
+            }
+          ],
+          "style": "EvenDivsNoProtectedRivalsStyle"
+        },
+        {
+          "cgid": 13,
+          "members": [
+            {
+              "key": "MSC"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        },
+        {
+          "cgid": 14,
+          "members": [
+            {
+              "key": "AAC"
+            }
+          ],
+          "style": "NoDivsAllConfOppsPlayedStyle"
+        }
+      ]
+    }
+  },
+  "unusedSlots": {
+    "about": "The 138-slot engine needs every slot filled; NAIA has 103 programs in this build, so 35 slots become Open Slot rows on the Independents slot: no schedule, last in the menu order. 2026-12-09 (RPCS3): as ordinary rows they were NOT ranked last (0-0 for ever, so ranked above every team with a loss, seeded into the playoff, and Conf Champ week never ended). The candidate data therefore makes them TEAM.TTYP 1 (the stock lower-division type: no poll, bowl or seed) and removes their players (training / returning-player limits); ${NAIA_WORK}/tools/data-c3.mts does both on the built roster and template until the builder does it itself, and the engine needs engine/naia-open-slots.json. Hiding them from team lists is unproven (divisions/README.md).",
+    "treatment": "filler",
+    "cgid": 5,
+    "name": "Open Slot",
+    "abbr": "OS",
+    "nickname": "Open",
+    "primary": "#555555",
+    "secondary": "#FFFFFF"
+  },
+  "sources": {
+    "about": "NAIA is not on ncaa.com; statsHub is unused. Strength = 2026 results model (tools/make-strength.py), not Massey. Poll: the NAIA Football Coaches' Top 25.",
+    "statsHub": "",
+    "masseyId": 0,
+    "pollColumns": [
+      "naia_rank"
+    ],
+    "pollRankBy": [
+      "naia_rank"
+    ],
+    "pollNames": "NAIA Coaches' Top 25"
+  },
+  "ratings": {
+    "about": "Rating scale of the roster build (Eric 2026-12-08: similar to the Division III scale, the best NAIA schools closer to the Division II scale). Base and span are those of Division III; the roster build stretches the team strength of the ranked programs (naia_strength.py: above 62 of 100 up to 121), so the best team has the base of a strong Division II team. Caps sit between the two divisions.",
+    "base": 58.0,
+    "span": 14.0,
+    "softCeil": 82.0,
+    "softKeep": 0.64,
+    "backupCap": 73,
+    "freshCap": [
+      65,
+      69
+    ],
+    "leaderFloor": [
+      82,
+      79,
+      76
+    ],
+    "tierCut": [
+      18,
+      74
+    ],
+    "tier": {
+      "high": [
+        [
+          90,
+          1
+        ],
+        [
+          83,
+          6
+        ]
+      ],
+      "avg": [
+        [
+          85,
+          1
+        ],
+        [
+          78,
+          8
+        ]
+      ],
+      "low": [
+        [
+          82,
+          1
+        ],
+        [
+          75,
+          5
+        ]
+      ]
+    }
+  },
+  "payload": {
+    "about": "What installer/gather.mjs adds to the payload beyond the tools' outputs. No ported teams.",
+    "logos": {
+      "scorebug": true
+    },
+    "conference": {
+      "shared": "combined"
+    },
+    "frontend": {
+      "hold": []
+    },
+    "side": [
+      "uniforms",
+      "fields"
+    ]
+  },
+  "fieldSamples": [
+    "College of Idaho",
+    "St. Thomas (FL)",
+    "Benedictine (KS)",
+    "Morningside",
+    "Montana Tech",
+    "Marian (IN)",
+    "Indiana Wesleyan",
+    "Grand View",
+    "Lindsey Wilson",
+    "Southwestern (KS)",
+    "Louisiana Christian",
+    "Reinhardt"
+  ],
+  "frontend": {
+    "loadingFillers": "teams",
+    "about": "Art choices of the front end (proposal). Featured banners: the 16 best teams by strength. Title stickers: the two top-ranked teams of 2026. Menu tiles: eight ranked teams from eight leagues.",
+    "titleStickers": [
+      {
+        "team": "College of Idaho",
+        "size": 215,
+        "angle": -7
+      },
+      {
+        "team": "St. Thomas (FL)",
+        "size": 185,
+        "angle": 8
+      }
+    ],
+    "menuTiles": {
+      "100": "College of Idaho",
+      "101": "St. Thomas (FL)",
+      "103": "Benedictine (KS)",
+      "104": "Morningside",
+      "105": "Marian (IN)",
+      "106": "Lindsey Wilson",
+      "107": "Southwestern (KS)",
+      "108": "Louisiana Christian"
+    },
+    "introTilesPerRow": 5,
+    "introQuality": 32,
+    "newsGridColumns": 5
+  },
+  "engine": {
+    "about": "14Forever by Fang (used with permission), 138 team slots as he built it. NAIA uses 103 of the 126 original slots (TGID 2..107 without the five slots whose field id is a spare in Division III); each keeps the slot code, stadium row and field id that slot has in the Division III 138 build (keepSlots / keepFields, proven in game there). The 12 added slots (TGID 116..127) hold Open Slot rows.",
+    "teams": 138,
+    "keepSlots": "${NAIA_WORK}/Rosters/naia-2026/control-keep/slots-keep.csv",
+    "keepFields": "${NAIA_WORK}/Rosters/naia-2026/control-keep/fields-keep.csv",
+    "retiredStadiums": [
+      259,
+      258,
+      184,
+      257
+    ]
+  }
+}

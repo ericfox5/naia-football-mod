@@ -1,0 +1,128 @@
+# Team abbreviations (TEAM.TSNA, 2-4 characters, each used once). team = the name in the team list.
+team,abbr
+Wisconsin-Eau Claire,UWEC
+Wisconsin-La Crosse,UWL
+Wisconsin-Oshkosh,UWO
+Wisconsin-Platteville,UWP
+Wisconsin-River Falls,UWRF
+Wisconsin-Stevens Point,UWSP
+Wisconsin-Stout,UWS
+Wisconsin-Whitewater,UWW
+East Texas Baptist,ETBU
+Hardin-Simmons,HSU
+Howard Payne,HPU
+Mary Hardin-Baylor,UMHB
+McMurry,MCM
+Schreiner,SCHR
+Carnegie Mellon,CMU
+Dickinson,DICK
+Franklin & Marshall,F&M
+Gettysburg,GBRG
+Johns Hopkins,JHU
+McDaniel,MCD
+Muhlenberg,MUHL
+Ursinus,URS
+Amherst,AMH
+Bates,BATE
+Bowdoin,BOW
+Colby,COLB
+Hamilton,HAM
+Middlebury,MIDD
+Trinity (CT),TRIN
+Tufts,TUFT
+Wesleyan,WES
+Williams,WILL
+Baldwin Wallace,BW
+Capital,CAP
+Heidelberg,HEID
+Marietta,MAR
+Mount Union,MTU
+Muskingum,MUSK
+Ohio Northern,ONU
+Otterbein,OTT
+Wilmington,WILM
+Adrian,ADR
+Albion,ALB
+Alma,ALMA
+Calvin,CALV
+Hope,HOPE
+Kalamazoo,KZOO
+Olivet,OLIV
+Trine,TRNE
+Alfred,ALF
+Alfred State,ALFS
+Brockport,BRPT
+Cortland,CORT
+Hartwick,HART
+Morrisville,MORR
+St. John Fisher,SJF
+Utica,UTI
+Augustana (IL),AUG
+Carroll (WI),CARR
+Carthage,CART
+Elmhurst,ELM
+Illinois Wesleyan,IWU
+Millikin,MILL
+North Central (IL),NCC
+North Park,NPU
+Wheaton (IL),WHE
+Christopher Newport,CNU
+Kean,KEAN
+Montclair State,MSU
+Rowan,ROW
+Salisbury,SAL
+TCNJ,TCNJ
+Vermont State Castleton,VTSU
+William Paterson,WPU
+DePauw,DPU
+Denison,DEN
+John Carroll,JCU
+Kenyon,KEN
+Oberlin,OBER
+Ohio Wesleyan,OWU
+Wabash,WAB
+Washington (St. Louis),WUSL
+Wittenberg,WITT
+Wooster,WOO
+Berry,BERR
+Centre,CENT
+Maryville (TN),MVC
+Millsaps,MILS
+Rhodes,RHOD
+Sewanee,SEW
+Southwestern,SWU
+Trinity (TX),TRTX
+Coast Guard,CGA
+MIT,MIT
+Merchant Marine,USMM
+Norwich,NOR
+SUNY-Maritime,SUNM
+Salve Regina,SRU
+Springfield,SPR
+WPI,WPI
+Allegheny,ALLG
+Bethany,BETH
+Case Western Reserve,CWRU
+Geneva,GEN
+Grove City,GCC
+Hiram,HIR
+Saint Francis,SFU
+St. Vincent,SVC
+Thiel,THL
+Washington & Jefferson,W&J
+Waynesburg,WAY
+Westminster (PA),WCPA
+Bethel,BTHL
+Coe,COE
+Concordia (Moorhead),CORD
+Endicott,END
+Hampden-Sydney,H-SC
+Hanover,HAN
+Hobart,HOB
+Ithaca,ITH
+Linfield,LIN
+RPI,RPI
+Randolph-Macon,RMC
+Saint John's (MN),SJU
+Susquehanna,SUSQ
+Wartburg,WART

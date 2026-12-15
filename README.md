@@ -126,6 +126,8 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
   Google Fonts: Lobster (Pablo Impallari), Bevan and Damion (Vernon Adams), Russo One (Jovanny Lemonad),
   Playball (Robert Leuschke), Mr Dafoe (Sudtipos), Yesteryear (Brian J. Bonislawsky), Pacifico (Vernon Adams) and
   Molle (Elena Albertoni). Only the finished pictures are in the game, no font files.
+- Score bug nicknames: Sedgwick Ave Display by Kevin Burke and Pedro Vergani (SIL Open Font License 1.1). Only the
+  finished pictures are in the game, no font files.
 - Rosters, coaches, colors and marks come from the schools' and conferences' own websites.
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.
 

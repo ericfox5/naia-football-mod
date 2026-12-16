@@ -34,15 +34,16 @@ football. Your NCAA Football 14 install and its saves are not changed.
 - The game can be unmodded or have College Football Revamped, 14Forever, the FCS mod or another mod on it. The
   installer reads only the parts of the game that mods leave alone and does not change your game. If it stops and
   says a game file is missing or changed, please open an issue.
-- About 10.9 GB of free disk space for the game, plus about 6.4 GB for the data the installer
-  downloads.
+- About 12 GB of free disk space for the game, plus about 9 GB for the data the installer downloads (about 10 GB
+  from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer. It downloads the game data itself, about 6.4 GB. The data files are in a
-  separate `data-` release; you do not need to download them.
+- **NAIA.exe**: the installer. It downloads the game data itself: about 8.9 GB for a new install (10.1 GB from an
+  unmodded game), about 519 MB to update 1.0.5. The data files are in a separate `data-` release; you do not need to
+  download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
 ## Install (RPCS3)
@@ -121,7 +122,10 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
 - NAIA Football is made by Eric Fox and builds on the [FCS mod](https://fcs-mod.online) project.
 - Game engine: 14Forever by Fang, used and shared with his permission. 14Forever is built on College Football
   Revamped.
+- The download for an unmodded game carries uniform, stadium and video work from College Football Revamped (V21);
+  all credit for that work goes to the CFBR team.
 - Dynasty menu art by Eric Fox.
+- Uniform templates by Mith, stripe template by YD, adidas WVN A1/Tiretread templates by Slab.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License). Some helmet marks are lettered with open-license
   Google Fonts: Lobster (Pablo Impallari), Bevan and Damion (Vernon Adams), Russo One (Jovanny Lemonad),
   Playball (Robert Leuschke), Mr Dafoe (Sudtipos), Yesteryear (Brian J. Bonislawsky), Pacifico (Vernon Adams) and

@@ -34,15 +34,15 @@ football. Your NCAA Football 14 install and its saves are not changed.
 - The game can be unmodded or have College Football Revamped, 14Forever, the FCS mod or another mod on it. The
   installer reads only the parts of the game that mods leave alone and does not change your game. If it stops and
   says a game file is missing or changed, please open an issue.
-- About 12 GB of free disk space for the game, plus about 9 GB for the data the installer downloads (about 11 GB
+- About 12 GB of free disk space for the game, plus about 10 GB for the data the installer downloads (about 11 GB
   from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer. It downloads the game data itself: about 9.4 GB for a new install (10.6 GB from an
-  unmodded game), about 573 MB to update 1.0.6. The data files are in a separate `data-` release; you do not need to
+- **NAIA.exe**: the installer. It downloads the game data itself: about 9.5 GB for a new install (10.8 GB from an
+  unmodded game), about 126 MB to update 1.0.7. The data files are in a separate `data-` release; you do not need to
   download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 

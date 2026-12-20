@@ -2,22 +2,25 @@
 
 ![NAIA Football](docs/img/naia-logo.png)
 
-Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA college
+Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA and junior college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**NAIA Football 1.0** is for RPCS3.
+**NAIA Football 2.0** is for RPCS3.
 
 ## What you get
 
 - **103 NAIA teams** in their 2026 conferences (KCAC, GPAC, Sooner, Sun, Heart, Frontier, Mid-States, Mid-South,
   Appalachian and the independents), with names, colors and logos. The seven programs that start play in 2027 are
-  included.
+  included. Mid-South and Appalachian play as one conference.
+- **35 junior college teams** (new in 2.0): the top junior college programs in three conferences of their own
+  (JUCO Central, JUCO Southeast, JUCO West), with real 2026 rosters of up to 70 players. They play in the same polls
+  and the same playoff as the NAIA teams. A mixed NAIA and junior college playoff is not real; it is just for fun.
 - **2026 rosters:** up to 90 players per team, taken from the schools' own athletics sites, and real head coaches
   for 96 teams. The programs that start in 2027 use the players they have published (a sprint football or
   Division III roster, or signees) and made-up players for the rest.
 - **Uniforms** for every team, with alternates where the school has them, and a small-school stadium for every
   home game.
-- **Dynasty:** the NAIA conferences, the polls, seven conference title games, a 12-team playoff ("NAIA First
+- **Dynasty:** the NAIA and junior college conferences, the polls, ten conference title games, a 12-team playoff ("NAIA First
   Round", "NAIA Playoffs") and the NAIA National Championship at Crowley ISD Multi-Purpose Stadium in Texas.
 - **NAIA Player of the Year** instead of the Heisman in the end-of-season popup.
 - **Create-A-Player** in Team Management, with every NAIA school and any jersey number from 0 to 99.
@@ -34,15 +37,15 @@ football. Your NCAA Football 14 install and its saves are not changed.
 - The game can be unmodded or have College Football Revamped, 14Forever, the FCS mod or another mod on it. The
   installer reads only the parts of the game that mods leave alone and does not change your game. If it stops and
   says a game file is missing or changed, please open an issue.
-- About 12 GB of free disk space for the game, plus about 10 GB for the data the installer downloads (about 11 GB
+- About 12 GB of free disk space for the game, plus about 11 GB for the data the installer downloads (about 12 GB
   from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer. It downloads the game data itself: about 9.5 GB for a new install (10.8 GB from an
-  unmodded game), about 126 MB to update 1.0.7. The data files are in a separate `data-` release; you do not need to
+- **NAIA.exe**: the installer. It downloads the game data itself: about 11.0 GB for a new install (12.3 GB from an
+  unmodded game), about 706 MB to update 1.0.8. The data files are in a separate `data-` release; you do not need to
   download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
@@ -61,6 +64,9 @@ The [latest release](https://github.com/ericfox5/naia-football-mod/releases/late
 Your NCAA Football 14 and its saves are not changed. Running NAIA.exe again repairs or finishes an install. The
 downloaded files are not needed to play and may be deleted afterwards.
 
+**Updating from 1.0:** 2.0 has its own save names. Your 1.0 dynasties and roster files stay on disk, but 2.0 does not
+list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
+
 ## Uninstall (RPCS3)
 
 1. Delete the `NAIA Football` game folder (the installer shows where it is).
@@ -74,8 +80,12 @@ There is no real-PS3 version of NAIA Football yet.
 
 ## Known limits
 
-- The game has 138 team slots. The 35 that NAIA does not use are named "Open Slot". They have no players, are not
-  ranked and play no games, but they can appear in some lists, such as head coach openings in the coaching carousel.
+- Mid-South/Appalachian has no conference title game and no all-conference team (the game has room for ten title
+  games). Its players can still be All-Americans.
+- Junior college players stay on their team for about three seasons (the game ages them like four-year players).
+- Iowa Western's home uniform, NDSCS's uniforms and some junior college away uniforms are placeholders in the
+  team's own colors, because no photo of them could be found. Three junior college head coaches are listed as
+  "Coach Placeholder" because no 2026 name could be confirmed.
 - The playoff has 12 teams. The real NAIA playoff has 20.
 - The playoff bracket screen still says "College Football Playoff" and shows a D3 trophy, and the playoff games still
   show original bowl logos.
@@ -132,9 +142,10 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
   Molle (Elena Albertoni). Only the finished pictures are in the game, no font files.
 - Score bug nicknames: Sedgwick Ave Display by Kevin Burke and Pedro Vergani (SIL Open Font License 1.1). Only the
   finished pictures are in the game, no font files.
-- Rosters, coaches, colors and marks come from the schools' and conferences' own websites.
+- Rosters, coaches, colors and marks come from the schools' and conferences' own websites; some junior college
+  uniforms were read from public photos of their games.
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.
 
-Not affiliated with or endorsed by the NAIA, its conferences or its member schools, or by EA. This repository holds
+Not affiliated with or endorsed by the NAIA, the NJCAA, the CCCAA, their conferences or their member schools, or by EA. This repository holds
 no game files. The installer needs your own copy of the game; the release download adds the mod's rosters,
 uniforms, fields and art to a copy of it.

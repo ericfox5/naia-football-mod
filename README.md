@@ -45,8 +45,8 @@ football. Your NCAA Football 14 install and its saves are not changed.
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
 - **NAIA.exe**: the installer. It downloads the game data itself: about 11.0 GB for a new install (12.3 GB from an
-  unmodded game), about 706 MB to update 1.0.8. The data files are in a separate `data-` release; you do not need to
-  download them.
+  unmodded game), about 43 MB to update 2.0.0 (about 749 MB from 1.0.8). The data files are in a separate `data-`
+  release; you do not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
 ## Install (RPCS3)
@@ -84,8 +84,7 @@ There is no real-PS3 version of NAIA Football yet.
   games). Its players can still be All-Americans.
 - Junior college players stay on their team for about three seasons (the game ages them like four-year players).
 - Iowa Western's home uniform, NDSCS's uniforms and some junior college away uniforms are placeholders in the
-  team's own colors, because no photo of them could be found. Three junior college head coaches are listed as
-  "Coach Placeholder" because no 2026 name could be confirmed.
+  team's own colors, because no photo of them could be found.
 - The playoff has 12 teams. The real NAIA playoff has 20.
 - The playoff bracket screen still says "College Football Playoff" and shows a D3 trophy, and the playoff games still
   show original bowl logos.
@@ -142,6 +141,8 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
   Molle (Elena Albertoni). Only the finished pictures are in the game, no font files.
 - Score bug nicknames: Sedgwick Ave Display by Kevin Burke and Pedro Vergani (SIL Open Font License 1.1). Only the
   finished pictures are in the game, no font files.
+- Coffeyville's helmet script: painted from the open-license Seaweed Script font by Font Diner (SIL Open Font License
+  1.1). Only the finished picture is in the game, no font file.
 - Rosters, coaches, colors and marks come from the schools' and conferences' own websites; some junior college
   uniforms were read from public photos of their games.
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.

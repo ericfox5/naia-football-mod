@@ -45,7 +45,7 @@ football. Your NCAA Football 14 install and its saves are not changed.
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
 - **NAIA.exe**: the installer. It downloads the game data itself: about 11.0 GB for a new install (12.3 GB from an
-  unmodded game), about 2 MB to update 2.0.1 (about 45 MB from 2.0.0, about 751 MB from
+  unmodded game), about 9 MB to update 2.0.2 (about 11 MB from 2.0.1, about 54 MB from 2.0.0, about 760 MB from
   1.0.8). The data files are in a separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
@@ -83,8 +83,8 @@ There is no real-PS3 version of NAIA Football yet.
 - Mid-South/Appalachian has no conference title game and no all-conference team (the game has room for ten title
   games). Its players can still be All-Americans.
 - Junior college players stay on their team for about three seasons (the game ages them like four-year players).
-- Iowa Western's home uniform, NDSCS's uniforms and some junior college away uniforms are placeholders in the
-  team's own colors, because no photo of them could be found.
+- Some junior college away uniforms are placeholders in the team's own colors, because no photo of them could be
+  found. The uniform picker still lists a few old stand-in parts for Iowa Western (navy) and NDSCS (red).
 - The playoff has 12 teams. The real NAIA playoff has 20.
 - The playoff bracket screen still says "College Football Playoff" and shows a D3 trophy, and the playoff games still
   show original bowl logos.
@@ -143,6 +143,8 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
   finished pictures are in the game, no font files.
 - Coffeyville's helmet script: painted from the open-license Seaweed Script font by Font Diner (SIL Open Font License
   1.1). Only the finished picture is in the game, no font file.
+- NDSCS's chest lettering: Cinzel by Natanael Gama (SIL Open Font License 1.1). Only the finished picture is in the
+  game, no font file.
 - Rosters, coaches, colors and marks come from the schools' and conferences' own websites; some junior college
   uniforms were read from public photos of their games.
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.

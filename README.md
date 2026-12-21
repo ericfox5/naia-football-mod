@@ -45,8 +45,8 @@ football. Your NCAA Football 14 install and its saves are not changed.
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
 - **NAIA.exe**: the installer. It downloads the game data itself: about 11.0 GB for a new install (12.3 GB from an
-  unmodded game), about 43 MB to update 2.0.0 (about 749 MB from 1.0.8). The data files are in a separate `data-`
-  release; you do not need to download them.
+  unmodded game), about 2 MB to update 2.0.1 (about 45 MB from 2.0.0, about 751 MB from
+  1.0.8). The data files are in a separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
 ## Install (RPCS3)

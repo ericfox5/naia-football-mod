@@ -5,7 +5,9 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA and junior college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**NAIA Football 3.0** is for RPCS3. New in 3.0: [Road to Glory](#road-to-glory), a career mode from high school to
+**NAIA Football 3.1** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a
+[real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.1: uniforms rebuilt for 83 teams, and Road to Glory
+TRANSFER no longer freezes the game. New in 3.0: [Road to Glory](#road-to-glory), a career mode from high school to
 college, with a Transfer Portal to our other mods.
 
 ![Road to Glory on the main menu](docs/img/rtg/01-menu.jpg)
@@ -22,7 +24,9 @@ college, with a Transfer Portal to our other mods.
   for 96 teams. The programs that start in 2027 use the players they have published (a sprint football or
   Division III roster, or signees) and made-up players for the rest.
 - **Uniforms** for every team, with alternates where the school has them, and a small-school stadium for every
-  home game.
+  home game. 3.1 rebuilds the uniforms of 83 teams (61 NAIA, 22 junior college) from 2024-2026 photos: real matte,
+  satin and metallic helmets, number outlines and sizes, more alternates, and helmets and pants you can pick in the
+  uniform screen.
 - **Dynasty:** the NAIA and junior college conferences, the polls, ten conference title games, a 12-team playoff ("NAIA First
   Round", "NAIA Playoffs") and the NAIA National Championship at Crowley ISD Multi-Purpose Stadium in Texas.
 - **Road to Glory** (new in 3.0): create a player at any position, play a high school season, sign with an NAIA or
@@ -276,21 +280,23 @@ college, with a Transfer Portal to our other mods.
 
 ## What you need (RPCS3)
 
+(For a real PS3, see [Real PS3 (HEN or CFW)](#real-ps3-hen-or-cfw).)
+
 - Windows 10 or 11 and [RPCS3](https://rpcs3.net) with **NCAA Football 14 (BLUS31159)** and its **1.02 update**
   installed and working.
 - The game can be unmodded or have College Football Revamped, 14Forever, the FCS mod or another mod on it. The
   installer reads only the parts of the game that mods leave alone and does not change your game. If it stops and
   says a game file is missing or changed, please open an issue.
-- About 12 GB of free disk space for the game, plus about 12 GB for the data the installer downloads (about 13 GB
+- About 12 GB of free disk space for the game, plus about 13 GB for the data the installer downloads (about 14 GB
   from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer. It downloads the game data itself: about 11.8 GB for a new install (13.1 GB from an
-  unmodded game), about 790 MB to update 2.0.3 (about 800 MB from 2.0.1 or 2.0.2, about 840 MB from 2.0.0, about
-  1.5 GB from 1.0.8). The data files are in a separate `data-` release; you do not need to download them.
+- **NAIA.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.7 GB for a
+  new install (14.0 GB from an unmodded game), about 420 MB to update 3.0, about 1.7 GB from 2.0.x and about 2.5 GB
+  from 1.0.8. The data files are in a separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
 ## Install (RPCS3)
@@ -298,7 +304,7 @@ The [latest release](https://github.com/ericfox5/naia-football-mod/releases/late
 1. Download **NAIA.exe** from the
    [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest).
 2. Close RPCS3.
-3. Double-click **NAIA.exe** and press **Next**. If Windows says "Windows protected your PC", click **More info**,
+3. Double-click **NAIA.exe**, choose **RPCS3 on this PC** and press **Next**. If Windows says "Windows protected your PC", click **More info**,
    then **Run anyway**.
 4. Choose your RPCS3 folder with **Browse...** if the installer did not find it.
 5. Press **Install**. It downloads the game data, checks your files and builds the game. This takes several
@@ -308,12 +314,13 @@ The [latest release](https://github.com/ericfox5/naia-football-mod/releases/late
 Your NCAA Football 14 and its saves are not changed. Running NAIA.exe again repairs or finishes an install. The
 downloaded files are not needed to play and may be deleted afterwards.
 
-**Updating from 2.0:** run the new NAIA.exe; it downloads only what changed. Your 2.0 dynasties keep working in 3.0
+**Updating from 2.0 or 3.0:** run the new NAIA.exe; it downloads only what changed (from 3.0 it builds the new
+uniform patch from the one 3.0 installed). Your 2.0 and 3.0 dynasties and Road to Glory careers keep working in 3.1
 and keep their save names, and so do your roster files. If you edited the roster file that came with NAIA Football,
 the update leaves your file as it is.
 
-**Updating from 1.0:** 2.0 and 3.0 have their own save names. Your 1.0 dynasties and roster files stay on disk, but
-3.0 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
+**Updating from 1.0:** 2.0 and later have their own save names. Your 1.0 dynasties and roster files stay on disk, but
+3.1 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
 
 ## Road to Glory
 
@@ -369,10 +376,37 @@ own, which takes about 10 to 15 minutes.
 
 ## Real PS3 (HEN or CFW)
 
-There is no real-PS3 version of NAIA Football yet.
+NAIA.exe also makes NAIA Football 3.1 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
+same data as the RPCS3 install.
+
+What you need:
+
+- A PS3 with **HEN or custom firmware (CFW)** and **webMAN MOD** or **multiMAN**.
+- Your own **NCAA Football 14 game folder**: the one with `PS3_DISC.SFB` and `PS3_GAME`, copied from your PS3, the
+  folder RPCS3 uses, or an ISO you have opened. Unmodded or modded, as for RPCS3.
+- The **update 01.02 EBOOT.BIN** from your PS3, unmodified: `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN` (copy it with
+  webMAN's FTP or multiMAN). If NCAA Football 14 is in RPCS3 on this PC, the installer can take both from there.
+- About 12 GB free on the PS3, and as much on this PC for the folder.
+
+Install:
+
+1. Run **NAIA.exe**, choose **A real PS3 (HEN or CFW)**, and pick your game folder and the EBOOT.BIN.
+2. The installer makes a folder on your PC (by default `NAIA Football for PS3` on your Desktop) with the game folder
+   and the game data. `WHAT-NEXT.txt` in it says how to copy them to the PS3: by FTP, or on a USB drive (FAT32 is fine
+   for NAIA). You can also type the PS3's IP address instead, and the installer sends the files over your network
+   (leave the PS3 on the XMB with no game running).
+3. Copy the game folder to `/dev_hdd0/GAMES/` and start **NAIA Football** once (the game makes its own game-data
+   folder), quit to the XMB, then copy the game data.
+
+NAIA Football on the PS3 is its own game with its own saves (`NAIA00026-...`). Your NCAA Football 14 and its saves are
+not changed. The commentary sound files are left out on the PS3 (the PS3 version runs without them). Uninstall on the
+PS3: delete `/dev_hdd0/GAMES/NAIA00026-[NAIA Football]` and `/dev_hdd0/game/NAIADATA1`; delete the `NAIA00026-...`
+saves in the Saved Data Utility if you want them gone too.
 
 ## Known limits
 
+- The real-PS3 option is new in 3.1. The files it makes match the NAIA build that runs on one PS3 with HEN, but the
+  installer itself has not yet been run against a PS3.
 - Mid-South/Appalachian has no conference title game and no all-conference team (the game has room for ten title
   games). Its players can still be All-Americans.
 - Junior college players stay on their team for about three seasons (the game ages them like four-year players).

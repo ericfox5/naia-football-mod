@@ -37,6 +37,243 @@ college, with a Transfer Portal to our other mods.
   [D3 Football](https://github.com/ericfox5/division-3-football-mod) and the [FCS mod](https://fcs-mod.online).
 - **Built on 14Forever** by Fang, the engine that lets the game hold more than 126 teams. It comes with the download.
 
+<!-- all-teams: start -->
+<details>
+<summary><a name="all-teams"><img src="docs/img/all-teams.svg" width="236" height="40" alt="All 138 teams" align="absmiddle"></a></summary>
+<h4>NAIA (103 teams)</h4>
+<table>
+<tr><th colspan="7" align="left">Appalachian Athletic Conference (7)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/bluefield.png" width="48" height="48" alt="Rams" title="Rams"><br><sub>Bluefield</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/kentucky-christian.png" width="48" height="48" alt="Knights" title="Knights"><br><sub>Kentucky Christian</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/pikeville.png" width="48" height="48" alt="Bears" title="Bears"><br><sub>Pikeville</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/point.png" width="48" height="48" alt="Skyhawks" title="Skyhawks"><br><sub>Point</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/reinhardt.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Reinhardt</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/rio-grande.png" width="48" height="48" alt="RedStorm" title="RedStorm"><br><sub>Rio Grande</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/union-commonwealth.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Union Commonwealth</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Frontier Conference (15)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/arizona-christian.png" width="48" height="48" alt="Firestorm" title="Firestorm"><br><sub>Arizona Christian</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/bismarck-state.png" width="48" height="48" alt="Mystics" title="Mystics"><br><sub>Bismarck State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/carroll-mt.png" width="48" height="48" alt="Fighting Saints" title="Fighting Saints"><br><sub>Carroll (MT)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/college-of-idaho.png" width="48" height="48" alt="Yotes" title="Yotes"><br><sub>College of Idaho</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dakota-state.png" width="48" height="48" alt="Trojans" title="Trojans"><br><sub>Dakota State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dickinson-state.png" width="48" height="48" alt="Blue Hawks" title="Blue Hawks"><br><sub>Dickinson State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/eastern-oregon.png" width="48" height="48" alt="Mountaineers" title="Mountaineers"><br><sub>Eastern Oregon</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/mayville-state.png" width="48" height="48" alt="Comets" title="Comets"><br><sub>Mayville State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/montana-tech.png" width="48" height="48" alt="Orediggers" title="Orediggers"><br><sub>Montana Tech</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/montana-western.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Montana Western</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/msu-northern.png" width="48" height="48" alt="Lights" title="Lights"><br><sub>MSU-Northern</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/rocky-mountain.png" width="48" height="48" alt="Battlin' Bears" title="Battlin' Bears"><br><sub>Rocky Mountain</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/simpson-ca.png" width="48" height="48" alt="Red Hawks" title="Red Hawks"><br><sub>Simpson (CA)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/southern-oregon.png" width="48" height="48" alt="Raiders" title="Raiders"><br><sub>Southern Oregon</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/valley-city-state.png" width="48" height="48" alt="Vikings" title="Vikings"><br><sub>Valley City State</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Great Plains Athletic Conference (11)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/briar-cliff.png" width="48" height="48" alt="Chargers" title="Chargers"><br><sub>Briar Cliff</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/concordia-ne.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Concordia (NE)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dakota-wesleyan.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Dakota Wesleyan</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/doane.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Doane</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dordt.png" width="48" height="48" alt="Defenders" title="Defenders"><br><sub>Dordt</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/hastings.png" width="48" height="48" alt="Broncos" title="Broncos"><br><sub>Hastings</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/midland.png" width="48" height="48" alt="Warriors" title="Warriors"><br><sub>Midland</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/morningside.png" width="48" height="48" alt="Mustangs" title="Mustangs"><br><sub>Morningside</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/mount-marty.png" width="48" height="48" alt="Lancers" title="Lancers"><br><sub>Mount Marty</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/northwestern-ia.png" width="48" height="48" alt="Red Raiders" title="Red Raiders"><br><sub>Northwestern (IA)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/waldorf.png" width="48" height="48" alt="Warriors" title="Warriors"><br><sub>Waldorf</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Heart of America Athletic Conference (15)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/baker.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>Baker</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/benedictine-ks.png" width="48" height="48" alt="Ravens" title="Ravens"><br><sub>Benedictine (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/central-methodist.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Central Methodist</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/clarke.png" width="48" height="48" alt="Pride" title="Pride"><br><sub>Clarke</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/culver-stockton.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>Culver-Stockton</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/graceland.png" width="48" height="48" alt="Yellowjackets" title="Yellowjackets"><br><sub>Graceland</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/grand-view.png" width="48" height="48" alt="Vikings" title="Vikings"><br><sub>Grand View</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/midamerica-nazarene.png" width="48" height="48" alt="Pioneers" title="Pioneers"><br><sub>MidAmerica Nazarene</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/missouri-baptist.png" width="48" height="48" alt="Spartans" title="Spartans"><br><sub>Missouri Baptist</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/missouri-valley.png" width="48" height="48" alt="Vikings" title="Vikings"><br><sub>Missouri Valley</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/mount-mercy.png" width="48" height="48" alt="Mustangs" title="Mustangs"><br><sub>Mount Mercy</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/peru-state.png" width="48" height="48" alt="Bobcats" title="Bobcats"><br><sub>Peru State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/st-ambrose.png" width="48" height="48" alt="Fighting Bees" title="Fighting Bees"><br><sub>St. Ambrose</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/william-penn.png" width="48" height="48" alt="Statesmen" title="Statesmen"><br><sub>William Penn</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/william-woods.png" width="48" height="48" alt="Owls" title="Owls"><br><sub>William Woods</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Kansas Collegiate Athletic Conference (12)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/avila.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Avila</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/bethany-ks.png" width="48" height="48" alt="Swedes" title="Swedes"><br><sub>Bethany (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/bethel-ks.png" width="48" height="48" alt="Threshers" title="Threshers"><br><sub>Bethel (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/evangel.png" width="48" height="48" alt="Valor" title="Valor"><br><sub>Evangel</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/friends.png" width="48" height="48" alt="Falcons" title="Falcons"><br><sub>Friends</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/kansas-wesleyan.png" width="48" height="48" alt="Coyotes" title="Coyotes"><br><sub>Kansas Wesleyan</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/mcpherson.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>McPherson</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/ottawa-ks.png" width="48" height="48" alt="Braves" title="Braves"><br><sub>Ottawa (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/saint-mary-ks.png" width="48" height="48" alt="Spires" title="Spires"><br><sub>Saint Mary (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/southwestern-ks.png" width="48" height="48" alt="Moundbuilders" title="Moundbuilders"><br><sub>Southwestern (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/sterling.png" width="48" height="48" alt="Warriors" title="Warriors"><br><sub>Sterling</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/tabor.png" width="48" height="48" alt="Bluejays" title="Bluejays"><br><sub>Tabor</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Mid-South Conference (6)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/bethel-tn.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>Bethel (TN)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/campbellsville.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Campbellsville</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/cumberland-tn.png" width="48" height="48" alt="Phoenix" title="Phoenix"><br><sub>Cumberland (TN)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/cumberlands-ky.png" width="48" height="48" alt="Patriots" title="Patriots"><br><sub>Cumberlands (KY)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/georgetown-ky.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Georgetown (KY)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/lindsey-wilson.png" width="48" height="48" alt="Blue Raiders" title="Blue Raiders"><br><sub>Lindsey Wilson</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Mid-States Football Association (14)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/calumet-st-joseph.png" width="48" height="48" alt="Crimson Wave" title="Crimson Wave"><br><sub>Calumet St. Joseph</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/defiance.png" width="48" height="48" alt="Yellow Jackets" title="Yellow Jackets"><br><sub>Defiance</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/indiana-wesleyan.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>Indiana Wesleyan</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/judson.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Judson</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/lawrence-tech.png" width="48" height="48" alt="Blue Devils" title="Blue Devils"><br><sub>Lawrence Tech</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/madonna.png" width="48" height="48" alt="Crusaders" title="Crusaders"><br><sub>Madonna</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/marian-in.png" width="48" height="48" alt="Knights" title="Knights"><br><sub>Marian (IN)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/midway.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Midway</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/olivet-nazarene.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Olivet Nazarene</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/saint-francis-in.png" width="48" height="48" alt="Cougars" title="Cougars"><br><sub>Saint Francis (IN)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/saint-xavier.png" width="48" height="48" alt="Cougars" title="Cougars"><br><sub>Saint Xavier</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/st-francis-il.png" width="48" height="48" alt="Fighting Saints" title="Fighting Saints"><br><sub>St. Francis (IL)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/st-mary-of-the-woods.png" width="48" height="48" alt="Pomeroys" title="Pomeroys"><br><sub>St. Mary-of-the-Woods</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/taylor.png" width="48" height="48" alt="Trojans" title="Trojans"><br><sub>Taylor</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Sooner Athletic Conference (10)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/arkansas-baptist.png" width="48" height="48" alt="Buffaloes" title="Buffaloes"><br><sub>Arkansas Baptist</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/langston.png" width="48" height="48" alt="Lions" title="Lions"><br><sub>Langston</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/louisiana-christian.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>Louisiana Christian</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/nelson.png" width="48" height="48" alt="Lions" title="Lions"><br><sub>Nelson</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/okla-panhandle-state.png" width="48" height="48" alt="Aggies" title="Aggies"><br><sub>Okla. Panhandle State</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/ouaz.png" width="48" height="48" alt="Spirit" title="Spirit"><br><sub>OUAZ</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/our-lady-of-the-lake.png" width="48" height="48" alt="Saints" title="Saints"><br><sub>Our Lady of the Lake</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/texas-college.png" width="48" height="48" alt="Steers" title="Steers"><br><sub>Texas College</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/texas-wesleyan.png" width="48" height="48" alt="Rams" title="Rams"><br><sub>Texas Wesleyan</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/wayland-baptist.png" width="48" height="48" alt="Pioneers" title="Pioneers"><br><sub>Wayland Baptist</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">The Sun Conference (8)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/ave-maria.png" width="48" height="48" alt="Gyrenes" title="Gyrenes"><br><sub>Ave Maria</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/florida-memorial.png" width="48" height="48" alt="Lions" title="Lions"><br><sub>Florida Memorial</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/keiser.png" width="48" height="48" alt="Seahawks" title="Seahawks"><br><sub>Keiser</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/southeastern.png" width="48" height="48" alt="Fire" title="Fire"><br><sub>Southeastern</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/st-thomas-fl.png" width="48" height="48" alt="Bobcats" title="Bobcats"><br><sub>St. Thomas (FL)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/thomas.png" width="48" height="48" alt="Night Hawks" title="Night Hawks"><br><sub>Thomas</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/warner.png" width="48" height="48" alt="Royals" title="Royals"><br><sub>Warner</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/webber-international.png" width="48" height="48" alt="Warriors" title="Warriors"><br><sub>Webber International</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">Independents (5)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/andrew.png" width="48" height="48" alt="Fighting Tigers" title="Fighting Tigers"><br><sub>Andrew</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/faulkner.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Faulkner</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/manchester.png" width="48" height="48" alt="Spartans" title="Spartans"><br><sub>Manchester</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/stillman.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Stillman</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/wilberforce.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Wilberforce</sub></td>
+</tr>
+</table>
+<h4>Junior colleges (35 teams)</h4>
+<table>
+<tr><th colspan="7" align="left">JUCO Central (16)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/blinn.png" width="48" height="48" alt="Buccaneers" title="Buccaneers"><br><sub>Blinn</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/butler-ks.png" width="48" height="48" alt="Grizzlies" title="Grizzlies"><br><sub>Butler (KS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/cisco.png" width="48" height="48" alt="Wranglers" title="Wranglers"><br><sub>Cisco</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/coffeyville.png" width="48" height="48" alt="Red Ravens" title="Red Ravens"><br><sub>Coffeyville</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dodge-city.png" width="48" height="48" alt="Conquistadors" title="Conquistadors"><br><sub>Dodge City</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/dupage.png" width="48" height="48" alt="Chaparrals" title="Chaparrals"><br><sub>DuPage</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/garden-city.png" width="48" height="48" alt="Broncbusters" title="Broncbusters"><br><sub>Garden City</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/hutchinson.png" width="48" height="48" alt="Blue Dragons" title="Blue Dragons"><br><sub>Hutchinson</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/iowa-central.png" width="48" height="48" alt="Tritons" title="Tritons"><br><sub>Iowa Central</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/iowa-western.png" width="48" height="48" alt="Reivers" title="Reivers"><br><sub>Iowa Western</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/kilgore.png" width="48" height="48" alt="Rangers" title="Rangers"><br><sub>Kilgore</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/navarro.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Navarro</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/ndscs.png" width="48" height="48" alt="Wildcats" title="Wildcats"><br><sub>NDSCS</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/new-mexico-military.png" width="48" height="48" alt="Broncos" title="Broncos"><br><sub>New Mexico Military</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/trinity-valley.png" width="48" height="48" alt="Cardinals" title="Cardinals"><br><sub>Trinity Valley</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/tyler.png" width="48" height="48" alt="Apaches" title="Apaches"><br><sub>Tyler</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">JUCO Southeast (9)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/copiah-lincoln.png" width="48" height="48" alt="Wolves" title="Wolves"><br><sub>Copiah-Lincoln</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/east-central-ms.png" width="48" height="48" alt="Warriors" title="Warriors"><br><sub>East Central (MS)</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/east-mississippi.png" width="48" height="48" alt="Lions" title="Lions"><br><sub>East Mississippi</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/georgia-military.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Georgia Military</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/hinds.png" width="48" height="48" alt="Eagles" title="Eagles"><br><sub>Hinds</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/itawamba.png" width="48" height="48" alt="Indians" title="Indians"><br><sub>Itawamba</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/jones-ms.png" width="48" height="48" alt="Bobcats" title="Bobcats"><br><sub>Jones (MS)</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/miss-gulf-coast.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>Miss. Gulf Coast</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/northwest-mississippi.png" width="48" height="48" alt="Rangers" title="Rangers"><br><sub>Northwest Mississippi</sub></td>
+</tr>
+</table>
+<table>
+<tr><th colspan="7" align="left">JUCO West (10)</th></tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/butte.png" width="48" height="48" alt="Roadrunners" title="Roadrunners"><br><sub>Butte</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/fresno-city.png" width="48" height="48" alt="Rams" title="Rams"><br><sub>Fresno City</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/golden-west.png" width="48" height="48" alt="Rustlers" title="Rustlers"><br><sub>Golden West</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/modesto.png" width="48" height="48" alt="Pirates" title="Pirates"><br><sub>Modesto</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/mt-san-antonio.png" width="48" height="48" alt="Mounties" title="Mounties"><br><sub>Mt. San Antonio</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/riverside-city.png" width="48" height="48" alt="Tigers" title="Tigers"><br><sub>Riverside City</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/saddleback.png" width="48" height="48" alt="Bobcats" title="Bobcats"><br><sub>Saddleback</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/san-diego-mesa.png" width="48" height="48" alt="Olympians" title="Olympians"><br><sub>San Diego Mesa</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/san-mateo.png" width="48" height="48" alt="Bulldogs" title="Bulldogs"><br><sub>San Mateo</sub></td>
+<td align="center" valign="top" width="110"><img src="docs/img/teams/snow.png" width="48" height="48" alt="Badgers" title="Badgers"><br><sub>Snow</sub></td>
+</tr>
+</table>
+</details>
+<!-- all-teams: end -->
+
 ## What you need (RPCS3)
 
 - Windows 10 or 11 and [RPCS3](https://rpcs3.net) with **NCAA Football 14 (BLUS31159)** and its **1.02 update**

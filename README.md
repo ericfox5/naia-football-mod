@@ -384,8 +384,17 @@ What you need:
 - A PS3 with **HEN or custom firmware (CFW)** and **webMAN MOD** or **multiMAN**.
 - Your own **NCAA Football 14 game folder**: the one with `PS3_DISC.SFB` and `PS3_GAME`, copied from your PS3, the
   folder RPCS3 uses, or an ISO you have opened. Unmodded or modded, as for RPCS3.
-- The **update 01.02 EBOOT.BIN** from your PS3, unmodified: `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN` (copy it with
-  webMAN's FTP or multiMAN). If NCAA Football 14 is in RPCS3 on this PC, the installer can take both from there.
+- **Sony's own 1.02 update file for NCAA Football 14**, `EBOOT.BIN`, unmodified. The installer only reads it, to sign
+  the new game. It changes nothing on your PS3.
+  - A good copy is on your PS3: `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN`. College Football Revamped leaves it as
+    Sony made it. Copy it to this PC with webMAN's FTP, multiMAN or a USB stick (copy it, do not move it). Or type
+    your PS3's address in **My PS3's address**, and the installer reads it from the PS3 itself.
+  - RPCS3's copy (`dev_hdd0\game\BLUS31159\USRDIR\EBOOT.BIN`) is the same file only if no mod replaced it. FCS
+    Football before 5.1 and 14Forever 0.1 replace it.
+  - If you used the FCS mod PS3 patcher, take `EBOOT.BIN.original` from the folder it ran in.
+  - If the file you choose is not Sony's, the installer looks for a good copy on this PC (next to it, in FCS
+    Football's backups, in every RPCS3 folder) and says which one it used. If it finds none, it says what the file
+    is and where to look.
 - About 12 GB free on the PS3, and as much on this PC for the folder.
 
 Install:

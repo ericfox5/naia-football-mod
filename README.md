@@ -5,7 +5,7 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA and junior college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**NAIA Football 3.2** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
+**NAIA Football 3.3** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.2: the real-PS3 install finds a good copy of Sony's 1.02 update file
 itself (or reads it from your PS3) and says plainly when a file can't be used; no game data changed. New in 3.1:
 uniforms rebuilt for 83 teams, and Road to Glory TRANSFER no longer freezes the game. New in 3.0: [Road to
@@ -295,9 +295,9 @@ Glory](#road-to-glory), a career mode from high school to college, with a Transf
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.7 GB for a
-  new install (14.0 GB from an unmodded game), nothing from 3.1 (it is up to date already), about 420 MB to update
-  3.0, about 1.7 GB from 2.0.x and about 2.5 GB from 1.0.8. The data files are in a separate `data-` release; you do
+- **NAIA.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.8 GB for a
+  new install (14.1 GB from an unmodded game), about 31 MB to update 3.2 or 3.1, about 450 MB from 3.0, about 1.8 GB
+  from 2.0.x and about 2.5 GB from 1.0.8. The data files are in a separate `data-` release; you do
   not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
@@ -317,12 +317,12 @@ Your NCAA Football 14 and its saves are not changed. Running NAIA.exe again repa
 downloaded files are not needed to play and may be deleted afterwards.
 
 **Updating from 2.0 or 3.0:** run the new NAIA.exe; it downloads only what changed (from 3.0 it builds the new
-uniform patch from the one 3.0 installed). Your 2.0 and 3.0 dynasties and Road to Glory careers keep working in 3.2
+uniform patch from the one 3.0 installed). Your 2.0 and 3.0 dynasties and Road to Glory careers keep working in 3.3
 and keep their save names, and so do your roster files. If you edited the roster file that came with NAIA Football,
 the update leaves your file as it is.
 
 **Updating from 1.0:** 2.0 and later have their own save names. Your 1.0 dynasties and roster files stay on disk, but
-3.2 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
+3.3 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
 
 ## Road to Glory
 
@@ -378,7 +378,7 @@ own, which takes about 10 to 15 minutes.
 
 ## Real PS3 (HEN or CFW)
 
-NAIA.exe also makes NAIA Football 3.2 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
+NAIA.exe also makes NAIA Football 3.3 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
 same data as the RPCS3 install.
 
 What you need:

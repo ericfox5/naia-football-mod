@@ -5,11 +5,12 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA and junior college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**NAIA Football 3.3** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
-with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.2: the real-PS3 install finds a good copy of Sony's 1.02 update file
-itself (or reads it from your PS3) and says plainly when a file can't be used; no game data changed. New in 3.1:
-uniforms rebuilt for 83 teams, and Road to Glory TRANSFER no longer freezes the game. New in 3.0: [Road to
-Glory](#road-to-glory), a career mode from high school to college, with a Transfer Portal to our other mods.
+**NAIA Football 3.4** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
+with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.4: the 64 high schools in Road to Glory are real ones, and uniforms
+were reworked for 14 schools. New in 3.2: the real-PS3 install finds a good copy of Sony's 1.02 update file itself (or
+reads it from your PS3) and says plainly when a file can't be used; no game data changed. New in 3.1: uniforms rebuilt
+for 83 teams, and Road to Glory TRANSFER no longer freezes the game. New in 3.0: [Road to Glory](#road-to-glory), a
+career mode from high school to college, with a Transfer Portal to our other mods.
 
 ![Road to Glory on the main menu](docs/img/rtg/01-menu.jpg)
 
@@ -288,16 +289,16 @@ Glory](#road-to-glory), a career mode from high school to college, with a Transf
 - The game can be unmodded or have College Football Revamped, 14Forever, the FCS mod or another mod on it. The
   installer reads only the parts of the game that mods leave alone and does not change your game. If it stops and
   says a game file is missing or changed, please open an issue.
-- About 12 GB of free disk space for the game, plus about 13 GB for the data the installer downloads (about 14 GB
+- About 12 GB of free disk space for the game, plus about 14 GB for the data the installer downloads (about 15 GB
   from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest) has:
 
-- **NAIA.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.8 GB for a
-  new install (14.1 GB from an unmodded game), about 31 MB to update 3.2 or 3.1, about 450 MB from 3.0, about 1.8 GB
-  from 2.0.x and about 2.5 GB from 1.0.8. The data files are in a separate `data-` release; you do
+- **NAIA.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 13.6 GB for a
+  new install (14.9 GB from an unmodded game), about 300 MB to update 3.3, 3.2 or 3.1, about 1.3 GB from 3.0, about
+  2.6 GB from 2.0.x and about 3.3 GB from 1.0.8. The data files are in a separate `data-` release; you do
   not need to download them.
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
@@ -316,13 +317,14 @@ The [latest release](https://github.com/ericfox5/naia-football-mod/releases/late
 Your NCAA Football 14 and its saves are not changed. Running NAIA.exe again repairs or finishes an install. The
 downloaded files are not needed to play and may be deleted afterwards.
 
-**Updating from 2.0 or 3.0:** run the new NAIA.exe; it downloads only what changed (from 3.0 it builds the new
-uniform patch from the one 3.0 installed). Your 2.0 and 3.0 dynasties and Road to Glory careers keep working in 3.3
-and keep their save names, and so do your roster files. If you edited the roster file that came with NAIA Football,
-the update leaves your file as it is.
+**Updating from 2.0 or 3.0:** run the new NAIA.exe; it downloads only what changed (from 3.0 it builds the new uniform
+patch from the one 3.0 installed). Your 2.0 and 3.0 dynasties and Road to Glory careers keep working in 3.4 and keep
+their save names, and so do your roster files. A career that is still in its high school season keeps its old school
+names, but wears the uniforms and logos of the real schools. If you edited the roster file that came with NAIA
+Football, the update leaves your file as it is.
 
 **Updating from 1.0:** 2.0 and later have their own save names. Your 1.0 dynasties and roster files stay on disk, but
-3.3 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
+3.4 does not list them, so start a new dynasty. If you want to finish a 1.0 dynasty, do it before you update.
 
 ## Road to Glory
 
@@ -338,8 +340,9 @@ Road to Glory is the third tile on the main menu, next to Play Now and Dynasty.
 **Start a career:**
 
 1. On the main menu choose **Road to Glory**, then **Create New Player**.
-2. Pick any position, kicker, punter and offensive line included. Under **Your School**, pick one of 64 made-up high
-   schools; each has its own uniform and logo, and the preview shows your player in it.
+2. Pick any position, kicker, punter and offensive line included. Under **Your School**, pick one of 64 real high
+   school programs ([list](#road-to-glory-high-schools)); each has its own uniforms and logo, and the preview shows
+   your player in them. The players are made up. Your opponents come from your school's region.
    Kickers, punters and linemen play high school with ratings that fit the Tendency you pick here (Power, Balanced,
    Accurate; Run Block, Balanced, Pass Block), and start college with them.
 3. Play your high school season. Good games earn recruiting points and scholarship offers.
@@ -369,6 +372,44 @@ own, which takes about 10 to 15 minutes.
 4. Commit. His new career starts the next season at that school. His ratings are scaled by position to his new
    division, he keeps his class (a junior becomes a senior), and he takes his place on the depth chart by rating.
 
+### Road to Glory high schools
+
+64 real schools, 16 per region. The menus use the short names in brackets where they differ.
+
+- **Northeast:** Bergen Catholic High School Crusaders, Oradell, NJ; Bishop Hendricken High School Hawks, Warwick,
+  RI [Hendricken]; Central Catholic High School Vikings, Pittsburgh, PA; DeMatha Catholic High School Stags,
+  Hyattsville, MD; Don Bosco Preparatory High School Ironmen, Ramsey, NJ; Imhotep Institute Charter High School
+  Panthers, Philadelphia, PA; Iona Preparatory School Gaels, New Rochelle, NY; Middletown High School Cavaliers,
+  Middletown, DE; Saint Frances Academy Panthers, Baltimore, MD [St. Frances]; Saint Joseph Regional High School
+  Green Knights, Montvale, NJ [St. Joseph Reg.]; St. John's College High School Cadets, Washington, DC; St. Joseph's
+  Preparatory School Hawks, Philadelphia, PA [St. Joe's Prep]; Thornton Academy Golden Trojans, Saco, ME; Wayne
+  Hills High School Patriots, Wayne, NJ; Wayne Valley High School Indians, Wayne, NJ; Xaverian Brothers High School
+  Hawks, Westwood, MA
+- **Southeast:** Bryant High School Hornets, Bryant, AR; Buford High School Wolves, Buford, GA; Carrollton High
+  School Trojans, Carrollton, GA; Christopher Columbus High School Explorers, Miami, FL [Columbus]; Dutch Fork High
+  School Silver Foxes, Irmo, SC; Edna Karr High School Cougars, New Orleans, LA; Highland Springs High School
+  Springers, Highland Springs, VA; IMG Academy Ascenders, Bradenton, FL; Lakeland Senior High School Dreadnaughts,
+  Lakeland, FL; St. Thomas Aquinas High School Raiders, Fort Lauderdale, FL [St. Thomas Aq.]; The Baylor School Red
+  Raiders, Chattanooga, TN [Baylor]; Thomas County Central High School Yellow Jackets, Thomasville, GA [Thomas
+  Central]; Thompson High School Warriors, Alabaster, AL; Trinity High School Shamrocks, Louisville, KY; Tupelo High
+  School Golden Wave, Tupelo, MS; William Amos Hough High School Huskies, Cornelius, NC [Hough]
+- **Midwest:** Arrowhead High School Warhawks, Hartland, WI; Avon High School Eagles, Avon, OH; Bishop Watterson
+  High School Eagles, Columbus, OH [Watterson]; Brandon Valley High School Lynx, Brandon, SD; Brother Rice High
+  School Crusaders, Chicago, IL; Brownsburg High School Bulldogs, Brownsburg, IN; Cathedral High School Fighting
+  Irish, Indianapolis, IN; Detroit Catholic Central High School Shamrocks, Novi, MI [Detroit CC]; Dowling Catholic
+  High School Maroons, West Des Moines, IA; Edina High School Hornets, Edina, MN; Millard South High School
+  Patriots, Omaha, NE; Mount Carmel High School Caravan, Chicago, IL; Olathe Northwest High School Ravens, Olathe,
+  KS [Olathe NW]; Platte County High School Pirates, Platte City, MO; Princeton High School Vikings, Sharonville,
+  OH; St. Edward High School Eagles, Lakewood, OH
+- **West:** Allen High School Eagles, Allen, TX; Basha High School Bears, Chandler, AZ; Bishop Gorman High School
+  Gaels, Las Vegas, NV; Bixby High School Spartans, Bixby, OK; Cherry Creek High School Bruins, Greenwood Village,
+  CO; Corner Canyon High School Chargers, Draper, UT; De La Salle High School Spartans, Concord, CA; Duncanville
+  High School Panthers, Duncanville, TX; Kahuku High & Intermediate School Red Raiders, Kahuku, HI; Lake Oswego High
+  School Lakers, Lake Oswego, OR; Mater Dei High School Monarchs, Santa Ana, CA; North Shore Senior High School
+  Mustangs, Galena Park, TX; Puyallup High School Vikings, Puyallup, WA; Santa Margarita Catholic High School
+  Eagles, Rancho Santa Margarita, CA; Sierra Canyon School Trailblazers, Chatsworth, CA; St. John Bosco High School
+  Braves, Bellflower, CA
+
 ## Uninstall (RPCS3)
 
 1. Delete the `NAIA Football` game folder (the installer shows where it is).
@@ -378,7 +419,7 @@ own, which takes about 10 to 15 minutes.
 
 ## Real PS3 (HEN or CFW)
 
-NAIA.exe also makes NAIA Football 3.3 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
+NAIA.exe also makes NAIA Football 3.4 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
 same data as the RPCS3 install.
 
 What you need:
@@ -436,6 +477,9 @@ saves in the Saved Data Utility if you want them gone too.
 - Union Commonwealth and Nelson publish no positions on their rosters, so their players' positions are estimated
   from jersey numbers and sizes.
 - A few helmets are plain where the school's mark could not be drawn.
+- In RPCS3, the number on the right side of some helmets can show the number of another player on the field. The left
+  side and the back are correct, and on a real PS3 every helmet is correct. This is an emulator limit, not a problem
+  with the mod.
 - News and recruiting photos are still the game's own.
 - Road to Glory: in a long career, team rosters get a little smaller each season, and the high school coin toss
   still says "College Football".
@@ -475,13 +519,12 @@ The last line writes `NAIA.exe`, `SHA256SUMS` and the data release's checksum li
 - Dynasty, Road to Glory and Transfer Portal menu art by Eric Fox.
 - Uniform templates by Mith, stripe template by YD, adidas WVN A1/Tiretread templates by Slab (also used for the
   Road to Glory high schools).
-- Road to Glory high school wordmarks are lettered with open-license fonts (SIL Open Font License): Graduate (Eduardo
-  Tunni), Black Ops One (James Grieshaber and Eben Sorkin), Anton and Bowlby One SC and Holtwood One SC (Vernon Adams),
-  Bungee (David Jonathan Ross), Alfa Slab One (JM Sole), Teko (Indian Type Foundry), Rye (Sorkin Type), Racing Sans
-  One (Pablo Impallari and Rodrigo Fuenzalida), Russo One (Jovanny Lemonad), Squada One (Admix Designs), Lobster and
-  Kaushan Script (Pablo Impallari), Staatliches (Brian LaRossa and Erica Carras), Saira Stencil One (Omnibus-Type)
-  and Mr Dafoe (Sudtipos). Only the finished pictures are in the game, no font files. The high school names and logos
-  are made up.
+- The 64 Road to Glory high schools are real schools. Their names, nicknames, logos and uniform designs belong to the
+  schools; they are used only to identify the schools in this free, non-commercial fan mod. No school is affiliated
+  with, endorses or sponsors this mod. The players are made up: no real players or rosters.
+- Some high school wordmarks are lettered with open-license fonts (SIL Open Font License): Graduate, Oswald, Anton,
+  Bebas Neue, Zilla Slab, Staatliches, Chivo, Cinzel, Bitter, Changa One, Squada One, Holtwood One SC, Alfa Slab One and
+  Old Standard TT. Only the finished pictures are in the game, no font files.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License). Some helmet marks are lettered with open-license
   Google Fonts: Lobster (Pablo Impallari), Bevan and Damion (Vernon Adams), Russo One (Jovanny Lemonad),
   Playball (Robert Leuschke), Mr Dafoe (Sudtipos), Yesteryear (Brian J. Bonislawsky), Pacifico (Vernon Adams) and

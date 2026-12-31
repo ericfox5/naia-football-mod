@@ -7,10 +7,11 @@ football. Your NCAA Football 14 install and its saves are not changed.
 
 **NAIA Football 3.4** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.4: the 64 high schools in Road to Glory are real ones, and uniforms
-were reworked for 14 schools. New in 3.2: the real-PS3 install finds a good copy of Sony's 1.02 update file itself (or
-reads it from your PS3) and says plainly when a file can't be used; no game data changed. New in 3.1: uniforms rebuilt
-for 83 teams, and Road to Glory TRANSFER no longer freezes the game. New in 3.0: [Road to Glory](#road-to-glory), a
-career mode from high school to college, with a Transfer Portal to our other mods.
+were reworked for 14 schools. It also fixes a crash when going in and out of Play Now several times in one session.
+New in 3.2: the real-PS3 install finds a good copy of Sony's 1.02 update file itself (or reads it from your PS3) and
+says plainly when a file can't be used; no game data changed. New in 3.1: uniforms rebuilt for 83 teams, and Road to
+Glory TRANSFER no longer freezes the game. New in 3.0: [Road to Glory](#road-to-glory), a career mode from high school
+to college, with a Transfer Portal to our other mods.
 
 ![Road to Glory on the main menu](docs/img/rtg/01-menu.jpg)
 

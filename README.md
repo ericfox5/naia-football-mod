@@ -366,7 +366,7 @@ own, which takes about 10 to 15 minutes.
    and from [D2 Football](https://github.com/ericfox5/division-2-football-mod),
    [D3 Football](https://github.com/ericfox5/division-3-football-mod), the [FCS mod](https://fcs-mod.online) and
    [Fang's 14Forever](https://github.com/ericfox5/fangs-14forever-football), when they are installed in the same
-   RPCS3. The other mods join the portal as their Road to Glory versions come out (D2 Football 3.0, D3 Football 5.0,
+   RPCS3 or on the same PS3. The other mods join the portal as their Road to Glory versions come out (D2 Football 3.0, D3 Football 5.0,
    FCS 5.0 and Fang's 14Forever 2.0).
 3. Pick a player. **Choose Your New School** shows his last season, his class for next season and the schools that
    offer him a spot; the School row lets you pick any other school too, and the preview shows him in its uniform.

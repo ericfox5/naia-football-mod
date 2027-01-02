@@ -5,6 +5,8 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **NAIA Football**, a separate game with NAIA and junior college
 football. Your NCAA Football 14 install and its saves are not changed.
 
+Website: [ncaafootball14.com](https://ncaafootball14.com): all our mods, screenshots, team lists and install help. This mod: [NAIA Football](https://ncaafootball14.com/mods/naia/).
+
 **NAIA Football 3.4** is the current version. One installer, NAIA.exe, puts it in RPCS3 or makes it for a [real PS3
 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.4: the 64 high schools in Road to Glory are real ones, and uniforms
 were reworked for 14 schools. It also fixes a crash when going in and out of Play Now several times in one session.
@@ -304,6 +306,8 @@ The [latest release](https://github.com/ericfox5/naia-football-mod/releases/late
 - **SHA256SUMS**: the checksum of NAIA.exe.
 
 ## Install (RPCS3)
+
+Step-by-step install help, and a ready-made prompt if you use an AI agent: [ncaafootball14.com/install](https://ncaafootball14.com/install/).
 
 1. Download **NAIA.exe** from the
    [latest release](https://github.com/ericfox5/naia-football-mod/releases/latest).
